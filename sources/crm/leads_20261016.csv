@@ -1,0 +1,11 @@
+lead_id,name,phone,email,utm_campaign,created_at
+lead0015,Aarav Sharma,09549642450,lead15@example.com,Summer Edit 15,2026-10-16 00:00:00
+lead0045,Aarav Sharma,08384945286,lead45@example.com,Unknown Campaign,2026-10-16 00:00:00
+lead0075,Aarav Sharma,09854095613,lead75@example.com,Summer Edit 15,2026-10-16 00:00:00
+lead0105,Aarav Sharma,09241761667,lead105@example.com,Summer Edit 15,2026-10-16 00:00:00
+lead0135,Aarav Sharma,09650624925,lead135@example.com,Unknown Campaign,2026-10-16 00:00:00
+lead0165,Aarav Sharma,07115413234,lead165@example.com,Summer Edit 15,2026-10-16 00:00:00
+lead0195,Aarav Sharma,,lead195@example.com,Summer Edit 15,2026-10-16 00:00:00
+lead0225,Aarav Sharma,07027970356,lead225@example.com,Unknown Campaign,2026-10-16 00:00:00
+lead0255,Aarav Sharma,09081596381,INVALID EMAIL,Summer Edit 15,2026-10-16 00:00:00
+lead0285,Aarav Sharma,08699800131,lead285@example.com,Summer Edit 15,2026-10-16 00:00:00

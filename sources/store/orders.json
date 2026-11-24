@@ -1,0 +1,2717 @@
+[
+  {
+    "order_id": "ord00001",
+    "customer_phone": "+91 9211838351",
+    "order_ts": "2026-10-02T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-01",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00002",
+    "customer_phone": "+91 8615511124",
+    "order_ts": "2026-10-03T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-02",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00002",
+    "customer_phone": "+91 8615511124",
+    "order_ts": "2026-10-05T05:30:00+05:30",
+    "status": "RETURNED",
+    "payment_mode": "COD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-02",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00003",
+    "customer_phone": "+91 9765269034",
+    "order_ts": "2026-10-04T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-03",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00004",
+    "customer_phone": "+91 6781767594",
+    "order_ts": "2026-10-05T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-04",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00005",
+    "customer_phone": "07962302194",
+    "order_ts": "2026-10-06T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-05",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00006",
+    "customer_phone": "+91 6181475156",
+    "order_ts": "2026-10-07T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-06",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00007",
+    "customer_phone": "+91 9788181888",
+    "order_ts": "2026-10-08T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-07",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00008",
+    "customer_phone": "+91 8162960992",
+    "order_ts": "2026-10-09T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-08",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00009",
+    "customer_phone": "+91 6479200156",
+    "order_ts": "2026-10-10T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-09",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00010",
+    "customer_phone": "08866285943",
+    "order_ts": "2026-10-11T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-10",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00011",
+    "order_ts": "2026-10-12T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-11",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ],
+    "phone_number": "+91 8230809688"
+  },
+  {
+    "order_id": "ord00012",
+    "customer_phone": "+91 8580293242",
+    "order_ts": "2026-10-13T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-12",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00013",
+    "customer_phone": "+91 8434067457",
+    "order_ts": "2026-10-14T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-13",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00014",
+    "customer_phone": "+91 6669173003",
+    "order_ts": "2026-10-15T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-14",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00015",
+    "customer_phone": "09549642450",
+    "order_ts": "2026-10-16T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-15",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00016",
+    "customer_phone": "+91 8988358515",
+    "order_ts": "2026-10-17T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-16",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00017",
+    "customer_phone": "+91 6268477320",
+    "order_ts": "2026-10-18T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-17",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00018",
+    "customer_phone": "+91 8078648165",
+    "order_ts": "2026-10-19T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-18",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00019",
+    "customer_phone": "+91 9931680799",
+    "order_ts": "2026-10-20T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-19",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00020",
+    "customer_phone": "08923857848",
+    "order_ts": "2026-10-21T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-00",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00021",
+    "customer_phone": "+91 6542631304",
+    "order_ts": "2026-10-22T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-01",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00022",
+    "order_ts": "2026-10-23T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-02",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ],
+    "phone_number": "+91 8985298102"
+  },
+  {
+    "order_id": "ord00023",
+    "customer_phone": "+91 7012148416",
+    "order_ts": "2026-10-24T00:00:00+00:00",
+    "status": "CANCELED",
+    "payment_mode": "COD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-03",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00024",
+    "customer_phone": "+91 9430846401",
+    "order_ts": "2026-10-25T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-04",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00025",
+    "customer_phone": "08552188025",
+    "order_ts": "2026-10-26T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-05",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00026",
+    "customer_phone": "+91 7281050152",
+    "order_ts": "2026-10-27T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-06",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00027",
+    "customer_phone": "+91 6366578992",
+    "order_ts": "2026-10-28T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-07",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00028",
+    "customer_phone": "+91 7879549240",
+    "order_ts": "2026-10-29T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-08",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00029",
+    "customer_phone": "+91 8099178659",
+    "order_ts": "2026-10-30T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 129900,
+    "items": [
+      {
+        "sku": "SKU-09",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00030",
+    "customer_phone": "06258575122",
+    "order_ts": "2026-10-01T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-10",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00031",
+    "customer_phone": "+91 6881477840",
+    "order_ts": "2026-10-02T00:00:00+00:00",
+    "status": "RETURNED",
+    "payment_mode": "CARD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-11",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00032",
+    "customer_phone": "+91 6205185843",
+    "order_ts": "2026-10-03T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-12",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00033",
+    "order_ts": "2026-10-04T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-13",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ],
+    "phone_number": "+91 9608970570"
+  },
+  {
+    "order_id": "ord00034",
+    "customer_phone": "+91 8792477819",
+    "order_ts": "2026-10-05T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-14",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00035",
+    "customer_phone": "08092169128",
+    "order_ts": "2026-10-06T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-15",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00036",
+    "customer_phone": "+91 6613856703",
+    "order_ts": "2026-10-07T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-16",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00037",
+    "customer_phone": "+91 7121636418",
+    "order_ts": "2026-10-08T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-17",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00038",
+    "customer_phone": "+91 6993006789",
+    "order_ts": "2026-10-09T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-18",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00039",
+    "customer_phone": "+91 6318632036",
+    "order_ts": "2026-10-10T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-19",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00040",
+    "customer_phone": "07246439108",
+    "order_ts": "2026-10-11T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-00",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00041",
+    "customer_phone": "+91 7142825607",
+    "order_ts": "2026-10-12T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-01",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00042",
+    "customer_phone": "+91 7897882681",
+    "order_ts": "2026-10-13T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-02",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00043",
+    "customer_phone": "+91 8503971206",
+    "order_ts": "2026-10-14T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-03",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00044",
+    "order_ts": "2026-10-15T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-04",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ],
+    "phone_number": "+91 9524341339"
+  },
+  {
+    "order_id": "ord00045",
+    "customer_phone": "08384945286",
+    "order_ts": "2026-10-16T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-05",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00046",
+    "customer_phone": "+91 9928305943",
+    "order_ts": "2026-10-17T05:30:00+05:30",
+    "status": "CANCELED",
+    "payment_mode": "CARD",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-06",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00047",
+    "customer_phone": "+91 9808421642",
+    "order_ts": "2026-10-18T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-07",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00048",
+    "customer_phone": "+91 6703129081",
+    "order_ts": "2026-10-19T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-08",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00049",
+    "customer_phone": "+91 9531539045",
+    "order_ts": "2026-10-20T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-09",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00050",
+    "customer_phone": "06894946295",
+    "order_ts": "2026-10-21T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-10",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00051",
+    "customer_phone": "+91 7852735234",
+    "order_ts": "2026-10-22T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-11",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00052",
+    "customer_phone": "+91 7071638466",
+    "order_ts": "2026-10-23T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-12",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00053",
+    "customer_phone": "+91 9829005286",
+    "order_ts": "2026-10-24T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-13",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00054",
+    "customer_phone": "+91 9632407914",
+    "order_ts": "2026-10-25T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-14",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00055",
+    "order_ts": "2026-10-26T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-15",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ],
+    "phone_number": "09994937428"
+  },
+  {
+    "order_id": "ord00056",
+    "customer_phone": "+91 8575229770",
+    "order_ts": "2026-10-27T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-16",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00057",
+    "customer_phone": "+91 9387653839",
+    "order_ts": "2026-10-28T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-17",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00058",
+    "customer_phone": "+91 7083009815",
+    "order_ts": "2026-10-29T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 129900,
+    "items": [
+      {
+        "sku": "SKU-18",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00059",
+    "customer_phone": "+91 7912013621",
+    "order_ts": "2026-10-30T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-19",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00060",
+    "customer_phone": "07206879322",
+    "order_ts": "2026-10-01T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-00",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00061",
+    "customer_phone": "+91 9281366501",
+    "order_ts": "2026-10-02T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-01",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00062",
+    "customer_phone": "+91 8333901142",
+    "order_ts": "2026-10-03T05:30:00+05:30",
+    "status": "RETURNED",
+    "payment_mode": "COD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-02",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00063",
+    "customer_phone": "+91 7580961059",
+    "order_ts": "2026-10-04T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-03",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00064",
+    "customer_phone": "+91 9334063367",
+    "order_ts": "2026-10-05T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-04",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00065",
+    "customer_phone": "+91 8712091023",
+    "order_ts": "2026-10-06T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-05",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00066",
+    "order_ts": "2026-10-07T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-06",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ],
+    "phone_number": "+91 8694034329"
+  },
+  {
+    "order_id": "ord00067",
+    "customer_phone": "+91 6625660029",
+    "order_ts": "2026-10-08T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-07",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00068",
+    "customer_phone": "+91 7112567223",
+    "order_ts": "2026-10-09T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-08",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00069",
+    "customer_phone": "+91 7510059778",
+    "order_ts": "2026-10-10T00:00:00+00:00",
+    "status": "CANCELED",
+    "payment_mode": "UPI",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-09",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00070",
+    "customer_phone": "07138022171",
+    "order_ts": "2026-10-11T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-10",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00071",
+    "customer_phone": "+91 6076713492",
+    "order_ts": "2026-10-12T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-11",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00072",
+    "customer_phone": "+91 6751397734",
+    "order_ts": "2026-10-13T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-12",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00073",
+    "customer_phone": "+91 7259099159",
+    "order_ts": "2026-10-14T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-13",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00074",
+    "customer_phone": "+91 6409918219",
+    "order_ts": "2026-10-15T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-14",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00075",
+    "customer_phone": "09854095613",
+    "order_ts": "2026-10-16T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-15",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00076",
+    "customer_phone": "+91 9855379776",
+    "order_ts": "2026-10-17T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-16",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00077",
+    "order_ts": "2026-10-18T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-17",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ],
+    "phone_number": "+91 7211607321"
+  },
+  {
+    "order_id": "ord00078",
+    "customer_phone": "+91 7440702850",
+    "order_ts": "2026-10-19T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-18",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00079",
+    "customer_phone": "+91 7256876587",
+    "order_ts": "2026-10-20T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-19",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00080",
+    "customer_phone": "06027440699",
+    "order_ts": "2026-10-21T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-00",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00081",
+    "customer_phone": "+91 9745015333",
+    "order_ts": "2026-10-22T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-01",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00082",
+    "customer_phone": "+91 8499189984",
+    "order_ts": "2026-10-23T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-02",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00083",
+    "customer_phone": "+91 6387663454",
+    "order_ts": "2026-10-24T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-03",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00084",
+    "customer_phone": "+91 6150512274",
+    "order_ts": "2026-10-25T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-04",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00085",
+    "customer_phone": "09624695578",
+    "order_ts": "2026-10-26T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-05",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00086",
+    "customer_phone": "+91 7797209297",
+    "order_ts": "2026-10-27T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-06",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00087",
+    "customer_phone": "+91 7562378816",
+    "order_ts": "2026-10-28T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 129900,
+    "items": [
+      {
+        "sku": "SKU-07",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00088",
+    "order_ts": "2026-10-29T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-08",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ],
+    "phone_number": "+91 8030854728"
+  },
+  {
+    "order_id": "ord00089",
+    "customer_phone": "+91 7603272256",
+    "order_ts": "2026-10-30T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-09",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00090",
+    "customer_phone": "07609203965",
+    "order_ts": "2026-10-01T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-10",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00091",
+    "customer_phone": "+91 7025892575",
+    "order_ts": "2026-10-02T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-11",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00092",
+    "customer_phone": "+91 9076126860",
+    "order_ts": "2026-10-03T05:30:00+05:30",
+    "status": "CANCELED",
+    "payment_mode": "COD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-12",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00093",
+    "customer_phone": "+91 7414925616",
+    "order_ts": "2026-10-04T00:00:00+00:00",
+    "status": "RETURNED",
+    "payment_mode": "UPI",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-13",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00094",
+    "customer_phone": "+91 9436318355",
+    "order_ts": "2026-10-05T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-14",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00095",
+    "customer_phone": "06780145265",
+    "order_ts": "2026-10-06T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-15",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00096",
+    "customer_phone": "+91 6668606857",
+    "order_ts": "2026-10-07T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-16",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00097",
+    "customer_phone": "+91 7571017843",
+    "order_ts": "2026-10-08T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-17",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00098",
+    "customer_phone": "+91 9060287501",
+    "order_ts": "2026-10-09T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-18",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00099",
+    "order_ts": "2026-10-10T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-19",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ],
+    "phone_number": "+91 6140728459"
+  },
+  {
+    "order_id": "ord00100",
+    "customer_phone": "06718062868",
+    "order_ts": "2026-10-11T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-00",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00101",
+    "customer_phone": "+91 8677159987",
+    "order_ts": "2026-10-12T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-01",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00102",
+    "customer_phone": "+91 6536195806",
+    "order_ts": "2026-10-13T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-02",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00103",
+    "customer_phone": "+91 7451952541",
+    "order_ts": "2026-10-14T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-03",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00104",
+    "customer_phone": "+91 6422441329",
+    "order_ts": "2026-10-15T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-04",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00105",
+    "customer_phone": "09241761667",
+    "order_ts": "2026-10-16T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-05",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00106",
+    "customer_phone": "+91 8875161163",
+    "order_ts": "2026-10-17T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-06",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00107",
+    "customer_phone": "+91 9773391786",
+    "order_ts": "2026-10-18T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-07",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00108",
+    "customer_phone": "+91 6424330390",
+    "order_ts": "2026-10-19T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-08",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00109",
+    "customer_phone": "+91 8404907418",
+    "order_ts": "2026-10-20T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-09",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00110",
+    "order_ts": "2026-10-21T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-10",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ],
+    "phone_number": "08565655815"
+  },
+  {
+    "order_id": "ord00111",
+    "customer_phone": "+91 9376135255",
+    "order_ts": "2026-10-22T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-11",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00112",
+    "customer_phone": "+91 6000029710",
+    "order_ts": "2026-10-23T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-12",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00113",
+    "customer_phone": "+91 6024300157",
+    "order_ts": "2026-10-24T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-13",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00114",
+    "customer_phone": "+91 6298978550",
+    "order_ts": "2026-10-25T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-14",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00115",
+    "customer_phone": "06104010557",
+    "order_ts": "2026-10-26T00:00:00+00:00",
+    "status": "CANCELED",
+    "payment_mode": "CARD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-15",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00116",
+    "customer_phone": "+91 7057064784",
+    "order_ts": "2026-10-27T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 129900,
+    "items": [
+      {
+        "sku": "SKU-16",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00117",
+    "customer_phone": "+91 7982848969",
+    "order_ts": "2026-10-28T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-17",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00118",
+    "customer_phone": "+91 9428588527",
+    "order_ts": "2026-10-29T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-18",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00119",
+    "customer_phone": "+91 6692004383",
+    "order_ts": "2026-10-30T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-19",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00120",
+    "customer_phone": "06357806134",
+    "order_ts": "2026-10-01T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-00",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00121",
+    "order_ts": "2026-10-02T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-01",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ],
+    "phone_number": "+91 6641365976"
+  },
+  {
+    "order_id": "ord00122",
+    "customer_phone": "+91 7074321028",
+    "order_ts": "2026-10-03T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-02",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00123",
+    "customer_phone": "+91 6036239513",
+    "order_ts": "2026-10-04T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-03",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00124",
+    "customer_phone": "+91 7206563258",
+    "order_ts": "2026-10-05T05:30:00+05:30",
+    "status": "RETURNED",
+    "payment_mode": "CARD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-04",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00125",
+    "customer_phone": "08201476868",
+    "order_ts": "2026-10-06T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-05",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00126",
+    "customer_phone": "+91 7525659529",
+    "order_ts": "2026-10-07T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-06",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00127",
+    "customer_phone": "+91 7168629595",
+    "order_ts": "2026-10-08T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-07",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00128",
+    "customer_phone": "+91 8085720120",
+    "order_ts": "2026-10-09T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-08",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00129",
+    "customer_phone": "+91 6541318876",
+    "order_ts": "2026-10-10T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-09",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00130",
+    "customer_phone": "+91 8220087042",
+    "order_ts": "2026-10-11T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-10",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00131",
+    "customer_phone": "+91 7558772902",
+    "order_ts": "2026-10-12T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-11",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00132",
+    "order_ts": "2026-10-13T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-12",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ],
+    "phone_number": "+91 7178239846"
+  },
+  {
+    "order_id": "ord00133",
+    "customer_phone": "+91 7754203026",
+    "order_ts": "2026-10-14T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-13",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00134",
+    "customer_phone": "+91 8626309878",
+    "order_ts": "2026-10-15T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-14",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00135",
+    "customer_phone": "09650624925",
+    "order_ts": "2026-10-16T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-15",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00136",
+    "customer_phone": "+91 6476575803",
+    "order_ts": "2026-10-17T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-16",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00137",
+    "customer_phone": "+91 7974964645",
+    "order_ts": "2026-10-18T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-17",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00138",
+    "customer_phone": "+91 8983729487",
+    "order_ts": "2026-10-19T05:30:00+05:30",
+    "status": "CANCELED",
+    "payment_mode": "UPI",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-18",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00139",
+    "customer_phone": "+91 6929084797",
+    "order_ts": "2026-10-20T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-19",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00140",
+    "customer_phone": "08408022103",
+    "order_ts": "2026-10-21T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-00",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00141",
+    "customer_phone": "+91 6642679034",
+    "order_ts": "2026-10-22T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-01",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00142",
+    "customer_phone": "+91 9351804744",
+    "order_ts": "2026-10-23T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-02",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00143",
+    "order_ts": "2026-10-24T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-03",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ],
+    "phone_number": "+91 9783095531"
+  },
+  {
+    "order_id": "ord00144",
+    "customer_phone": "+91 7588102835",
+    "order_ts": "2026-10-25T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-04",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00145",
+    "customer_phone": "09518635971",
+    "order_ts": "2026-10-26T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 129900,
+    "items": [
+      {
+        "sku": "SKU-05",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00146",
+    "customer_phone": "+91 8817199809",
+    "order_ts": "2026-10-27T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-06",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00147",
+    "customer_phone": "+91 8001286174",
+    "order_ts": "2026-10-28T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-07",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00148",
+    "customer_phone": "+91 7587745310",
+    "order_ts": "2026-10-29T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-08",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00149",
+    "customer_phone": "+91 8267165099",
+    "order_ts": "2026-10-30T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-09",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00150",
+    "customer_phone": "08964736548",
+    "order_ts": "2026-10-01T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-10",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00151",
+    "customer_phone": "+91 8492375129",
+    "order_ts": "2026-10-02T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-11",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00152",
+    "customer_phone": "+91 6090340245",
+    "order_ts": "2026-10-03T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-12",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00153",
+    "customer_phone": "+91 8861047801",
+    "order_ts": "2026-10-04T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-13",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00154",
+    "order_ts": "2026-10-05T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-14",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ],
+    "phone_number": "+91 6269193148"
+  },
+  {
+    "order_id": "ord00155",
+    "customer_phone": "07512091828",
+    "order_ts": "2026-10-06T00:00:00+00:00",
+    "status": "RETURNED",
+    "payment_mode": "COD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-15",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00156",
+    "customer_phone": "+91 7554415460",
+    "order_ts": "2026-10-07T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-16",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00157",
+    "customer_phone": "+91 8203651701",
+    "order_ts": "2026-10-08T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-17",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00158",
+    "customer_phone": "+91 6533126783",
+    "order_ts": "2026-10-09T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-18",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00159",
+    "customer_phone": "+91 6502570816",
+    "order_ts": "2026-10-10T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-19",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00160",
+    "customer_phone": "08649162225",
+    "order_ts": "2026-10-11T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-00",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00161",
+    "customer_phone": "+91 7526076555",
+    "order_ts": "2026-10-12T00:00:00+00:00",
+    "status": "CANCELED",
+    "payment_mode": "COD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-01",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00162",
+    "customer_phone": "+91 8529714633",
+    "order_ts": "2026-10-13T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 1598,
+    "items": [
+      {
+        "sku": "SKU-02",
+        "qty": "2",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00163",
+    "customer_phone": "+91 8843053946",
+    "order_ts": "2026-10-14T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-03",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00164",
+    "customer_phone": "+91 6582828916",
+    "order_ts": "2026-10-15T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-04",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00165",
+    "order_ts": "2026-10-16T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2397,
+    "items": [
+      {
+        "sku": "SKU-05",
+        "qty": "3",
+        "unit_price": 799
+      }
+    ],
+    "phone_number": "07115413234"
+  },
+  {
+    "order_id": "ord00166",
+    "customer_phone": "+91 9777115202",
+    "order_ts": "2026-10-17T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 998,
+    "items": [
+      {
+        "sku": "SKU-06",
+        "qty": "2",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00167",
+    "customer_phone": "+91 8636754422",
+    "order_ts": "2026-10-18T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1299,
+    "items": [
+      {
+        "sku": "SKU-07",
+        "qty": "1",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00168",
+    "customer_phone": "+91 9050661507",
+    "order_ts": "2026-10-19T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-08",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00169",
+    "customer_phone": "+91 8901194548",
+    "order_ts": "2026-10-20T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-09",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00170",
+    "customer_phone": "08449100031",
+    "order_ts": "2026-10-21T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-10",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00171",
+    "customer_phone": "+91 6528738981",
+    "order_ts": "2026-10-22T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-11",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00172",
+    "customer_phone": "+91 8003281188",
+    "order_ts": "2026-10-23T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-12",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00173",
+    "customer_phone": "+91 8521103069",
+    "order_ts": "2026-10-24T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 2598,
+    "items": [
+      {
+        "sku": "SKU-13",
+        "qty": "2",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00174",
+    "customer_phone": "+91 8008033347",
+    "order_ts": "2026-10-25T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 129900,
+    "items": [
+      {
+        "sku": "SKU-14",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00175",
+    "customer_phone": "08810696773",
+    "order_ts": "2026-10-26T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 799,
+    "items": [
+      {
+        "sku": "SKU-15",
+        "qty": "1",
+        "unit_price": 799
+      }
+    ]
+  },
+  {
+    "order_id": "ord00176",
+    "order_ts": "2026-10-27T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-16",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ],
+    "phone_number": "+91 8514601589"
+  },
+  {
+    "order_id": "ord00177",
+    "customer_phone": "+91 9742558630",
+    "order_ts": "2026-10-28T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 3897,
+    "items": [
+      {
+        "sku": "SKU-17",
+        "qty": "3",
+        "unit_price": 1299
+      }
+    ]
+  },
+  {
+    "order_id": "ord00178",
+    "customer_phone": "+91 9520422985",
+    "order_ts": "2026-10-29T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "CARD",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-18",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00179",
+    "customer_phone": "+91 8838052602",
+    "order_ts": "2026-10-30T00:00:00+00:00",
+    "status": "DELIVERED",
+    "payment_mode": "COD",
+    "total_amount": 1497,
+    "items": [
+      {
+        "sku": "SKU-19",
+        "qty": "3",
+        "unit_price": 499
+      }
+    ]
+  },
+  {
+    "order_id": "ord00180",
+    "customer_phone": "08982954039",
+    "order_ts": "2026-10-01T05:30:00+05:30",
+    "status": "DELIVERED",
+    "payment_mode": "UPI",
+    "total_amount": 499,
+    "items": [
+      {
+        "sku": "SKU-00",
+        "qty": "1",
+        "unit_price": 499
+      }
+    ]
+  }
+]

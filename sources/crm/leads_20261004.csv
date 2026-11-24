@@ -1,0 +1,11 @@
+lead_id,name,phone,email,utm_campaign,created_at
+lead0003,Rahul Nair,+91 9765269034,lead3@example.com,Summer Edit 03,2026-10-04 00:00:00
+lead0033,Rahul Nair,+91 9608970570,lead33@example.com,Summer Edit 03,2026-10-04 00:00:00
+lead0063,Rahul Nair,+91 7580961059,lead63@example.com,Unknown Campaign,2026-10-04 00:00:00
+lead0093,Rahul Nair,+91 7414925616,lead93@example.com,Summer Edit 03,2026-10-04 00:00:00
+lead0123,Rahul Nair,+91 6036239513,lead123@example.com,Summer Edit 03,2026-10-04 00:00:00
+lead0153,Rahul Nair,+91 8861047801,INVALID EMAIL,Unknown Campaign,2026-10-04 00:00:00
+lead0183,Rahul Nair,+91 7526218851,lead183@example.com,Summer Edit 03,2026-10-04 00:00:00
+lead0213,Rahul Nair,+91 7030690094,lead213@example.com,Summer Edit 03,2026-10-04 00:00:00
+lead0243,Rahul Nair,+91 9927962570,lead243@example.com,Unknown Campaign,2026-10-04 00:00:00
+lead0273,Rahul Nair,,lead273@example.com,Summer Edit 03,2026-10-04 00:00:00

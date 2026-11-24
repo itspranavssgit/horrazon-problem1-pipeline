@@ -1,0 +1,4512 @@
+[
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "FESTIVE FINDS 01 ",
+    "platform": "google",
+    "date": "2026-10-01",
+    "spend": "₹1,068.50",
+    "impressions": 6721,
+    "clicks": 578,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "EVERYDAY ESSENTIALS 02 ",
+    "platform": "meta",
+    "date": "2026-10-01",
+    "spend": "1363",
+    "impressions": 8890,
+    "clicks": 34,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "SUMMER EDIT 03 ",
+    "platform": "google",
+    "date": "2026-10-01",
+    "spend": "3674",
+    "impressions": 4626,
+    "clicks": 133,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "FESTIVE FINDS 04 ",
+    "platform": "meta",
+    "date": "2026-10-01",
+    "spend": "4672",
+    "impressions": 4132,
+    "clicks": 629,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "EVERYDAY ESSENTIALS 05 ",
+    "platform": "google",
+    "date": "2026-10-01",
+    "spend": "2667",
+    "impressions": 5306,
+    "clicks": 592,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "SUMMER EDIT 06 ",
+    "platform": "meta",
+    "date": "2026-10-01",
+    "spend": "2692",
+    "impressions": 3272,
+    "clicks": 155,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "FESTIVE FINDS 07 ",
+    "platform": "google",
+    "date": "2026-10-01",
+    "spend": "3792",
+    "impressions": 1110,
+    "clicks": 501,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "EVERYDAY ESSENTIALS 08 ",
+    "platform": "meta",
+    "date": "2026-10-01",
+    "spend": "2232",
+    "impressions": 3123,
+    "clicks": 376,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "SUMMER EDIT 09 ",
+    "platform": "google",
+    "date": "2026-10-01",
+    "spend": "4184",
+    "impressions": 8129,
+    "clicks": 460,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "FESTIVE FINDS 10 ",
+    "platform": "meta",
+    "date": "2026-10-01",
+    "spend": "2663",
+    "impressions": 7532,
+    "clicks": 542,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "EVERYDAY ESSENTIALS 11 ",
+    "platform": "google",
+    "date": "2026-10-01",
+    "spend": "1489",
+    "impressions": 3527,
+    "clicks": 300,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "SUMMER EDIT 12 ",
+    "platform": "meta",
+    "date": "2026-10-01",
+    "spend": "3111",
+    "impressions": 4745,
+    "clicks": 301,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "FESTIVE FINDS 13 ",
+    "platform": "google",
+    "date": "2026-10-01",
+    "spend": "915",
+    "impressions": 1512,
+    "clicks": 392,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "EVERYDAY ESSENTIALS 14 ",
+    "platform": "meta",
+    "date": "2026-10-01",
+    "spend": "3454",
+    "impressions": 1789,
+    "clicks": 252,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "SUMMER EDIT 15 ",
+    "platform": "google",
+    "date": "2026-10-01",
+    "spend": "2315",
+    "impressions": 5198,
+    "clicks": 339,
+    "updated_at": "2026-10-01T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "02/10/2026",
+    "spend": "944",
+    "impressions": 6970,
+    "clicks": 351,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "02/10/2026",
+    "spend": "3161",
+    "impressions": 6715,
+    "clicks": 181,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "02/10/2026",
+    "spend": "3078",
+    "impressions": 6142,
+    "clicks": 307,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "02/10/2026",
+    "spend": "1170",
+    "impressions": 7257,
+    "clicks": 332,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "02/10/2026",
+    "spend": "4246",
+    "impressions": 6102,
+    "clicks": 527,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "02/10/2026",
+    "spend": "1972",
+    "impressions": 3368,
+    "clicks": 325,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "02/10/2026",
+    "spend": "1849",
+    "impressions": 8857,
+    "clicks": 185,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "02/10/2026",
+    "spend": "3094",
+    "impressions": 7706,
+    "clicks": 450,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "02/10/2026",
+    "spend": "3864",
+    "impressions": 2920,
+    "clicks": 485,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "02/10/2026",
+    "spend": "2923",
+    "impressions": 4618,
+    "clicks": 95,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "02/10/2026",
+    "spend": "4122",
+    "impressions": 6904,
+    "clicks": 695,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "02/10/2026",
+    "spend": "3249",
+    "impressions": 7810,
+    "clicks": 626,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "02/10/2026",
+    "spend": "3144",
+    "impressions": 3208,
+    "clicks": 688,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "02/10/2026",
+    "spend": "893",
+    "impressions": 7026,
+    "clicks": 680,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "02/10/2026",
+    "spend": "2613",
+    "impressions": 6994,
+    "clicks": 485,
+    "updated_at": "2026-10-02T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "2026-10-03",
+    "spend": "1713",
+    "impressions": 8979,
+    "clicks": 451,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "2026-10-03",
+    "spend": "1710",
+    "impressions": 3980,
+    "clicks": 577,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "2026-10-03",
+    "spend": "4515",
+    "impressions": 6256,
+    "clicks": 644,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "2026-10-03",
+    "spend": "4422",
+    "impressions": 8148,
+    "clicks": 637,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "2026-10-03",
+    "spend": "2804",
+    "impressions": 1770,
+    "clicks": 136,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "2026-10-03",
+    "spend": "2693",
+    "impressions": 8562,
+    "clicks": 341,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "2026-10-03",
+    "spend": "3290",
+    "impressions": 7398,
+    "clicks": 111,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "2026-10-03",
+    "spend": "4193",
+    "impressions": 4797,
+    "clicks": 595,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "2026-10-03",
+    "spend": "1125",
+    "impressions": 2820,
+    "clicks": 661,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "2026-10-03",
+    "spend": "2441",
+    "impressions": 3026,
+    "clicks": 438,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "2026-10-03",
+    "spend": "1908",
+    "impressions": 2777,
+    "clicks": 218,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "2026-10-03",
+    "spend": "1346",
+    "impressions": 3395,
+    "clicks": 299,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "2026-10-03",
+    "spend": "1842",
+    "impressions": 4807,
+    "clicks": 494,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "2026-10-03",
+    "spend": "4496",
+    "impressions": 7477,
+    "clicks": 623,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "2026-10-03",
+    "spend": "891",
+    "impressions": 6306,
+    "clicks": 590,
+    "updated_at": "2026-10-03T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "04/10/2026",
+    "spend": "3192",
+    "impressions": 6972,
+    "clicks": 624,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "04/10/2026",
+    "spend": "744",
+    "impressions": 5911,
+    "clicks": 315,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "04/10/2026",
+    "spend": "2097",
+    "impressions": 8643,
+    "clicks": 700,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "04/10/2026",
+    "spend": "2925",
+    "impressions": 3280,
+    "clicks": 390,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "04/10/2026",
+    "spend": "4927",
+    "impressions": 5942,
+    "clicks": 191,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "04/10/2026",
+    "spend": "1712",
+    "impressions": 1165,
+    "clicks": 420,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "04/10/2026",
+    "spend": "4178",
+    "impressions": 3555,
+    "clicks": 290,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "04/10/2026",
+    "spend": "1403",
+    "impressions": 1923,
+    "clicks": 150,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "04/10/2026",
+    "spend": "2679",
+    "impressions": 2383,
+    "clicks": 126,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "04/10/2026",
+    "spend": "2709",
+    "impressions": 1596,
+    "clicks": 210,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "04/10/2026",
+    "spend": "4349",
+    "impressions": 3450,
+    "clicks": 285,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "04/10/2026",
+    "spend": "1829",
+    "impressions": 5204,
+    "clicks": 172,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "04/10/2026",
+    "spend": "2305",
+    "impressions": 6685,
+    "clicks": 37,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "04/10/2026",
+    "spend": "655",
+    "impressions": 4571,
+    "clicks": 358,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "04/10/2026",
+    "spend": "4030",
+    "impressions": 2201,
+    "clicks": 475,
+    "updated_at": "2026-10-04T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "FESTIVE FINDS 01 ",
+    "platform": "google",
+    "date": "2026-10-05",
+    "spend": "2612",
+    "impressions": 6604,
+    "clicks": 573,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "EVERYDAY ESSENTIALS 02 ",
+    "platform": "meta",
+    "date": "2026-10-05",
+    "spend": "3056",
+    "impressions": 6640,
+    "clicks": 558,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "SUMMER EDIT 03 ",
+    "platform": "google",
+    "date": "2026-10-05",
+    "spend": "2004",
+    "impressions": 6657,
+    "clicks": 418,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "FESTIVE FINDS 04 ",
+    "platform": "meta",
+    "date": "2026-10-05",
+    "spend": "3601",
+    "impressions": 4081,
+    "clicks": 326,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "EVERYDAY ESSENTIALS 05 ",
+    "platform": "google",
+    "date": "2026-10-05",
+    "spend": "1002",
+    "impressions": 1304,
+    "clicks": 186,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "SUMMER EDIT 06 ",
+    "platform": "meta",
+    "date": "2026-10-05",
+    "spend": "2904",
+    "impressions": 5990,
+    "clicks": 124,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "FESTIVE FINDS 07 ",
+    "platform": "google",
+    "date": "2026-10-05",
+    "spend": "3478",
+    "impressions": 4386,
+    "clicks": 450,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "EVERYDAY ESSENTIALS 08 ",
+    "platform": "meta",
+    "date": "2026-10-05",
+    "spend": "2959",
+    "impressions": 4787,
+    "clicks": 137,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "SUMMER EDIT 09 ",
+    "platform": "google",
+    "date": "2026-10-05",
+    "spend": "1469",
+    "impressions": 3789,
+    "clicks": 655,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "FESTIVE FINDS 10 ",
+    "platform": "meta",
+    "date": "2026-10-05",
+    "spend": "4183",
+    "impressions": 5702,
+    "clicks": 233,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "EVERYDAY ESSENTIALS 11 ",
+    "platform": "google",
+    "date": "2026-10-05",
+    "spend": "2702",
+    "impressions": 2662,
+    "clicks": 592,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "SUMMER EDIT 12 ",
+    "platform": "meta",
+    "date": "2026-10-05",
+    "spend": "3508",
+    "impressions": 7583,
+    "clicks": 340,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "FESTIVE FINDS 13 ",
+    "platform": "google",
+    "date": "2026-10-05",
+    "spend": "3767",
+    "impressions": 6147,
+    "clicks": 347,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "EVERYDAY ESSENTIALS 14 ",
+    "platform": "meta",
+    "date": "2026-10-05",
+    "spend": "2844",
+    "impressions": 2687,
+    "clicks": 646,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "SUMMER EDIT 15 ",
+    "platform": "google",
+    "date": "2026-10-05",
+    "spend": "1840",
+    "impressions": 3149,
+    "clicks": 309,
+    "updated_at": "2026-10-05T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "06/10/2026",
+    "spend": "3362",
+    "impressions": 4284,
+    "clicks": 64,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "06/10/2026",
+    "spend": "₹1,250.50",
+    "impressions": 4284,
+    "clicks": 64,
+    "updated_at": "2026-10-07T01:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "06/10/2026",
+    "spend": "4501",
+    "impressions": 8719,
+    "clicks": 293,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "06/10/2026",
+    "spend": "4990",
+    "impressions": 5604,
+    "clicks": 545,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "06/10/2026",
+    "spend": "2633",
+    "impressions": 5207,
+    "clicks": 214,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "06/10/2026",
+    "spend": "879",
+    "impressions": 8765,
+    "clicks": 314,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "06/10/2026",
+    "spend": "3317",
+    "impressions": 4681,
+    "clicks": 543,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "06/10/2026",
+    "spend": "3376",
+    "impressions": 4877,
+    "clicks": 107,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "06/10/2026",
+    "spend": "850",
+    "impressions": 8248,
+    "clicks": 235,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "06/10/2026",
+    "spend": "3337",
+    "impressions": 6697,
+    "clicks": 76,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "06/10/2026",
+    "spend": "4988",
+    "impressions": 5302,
+    "clicks": 554,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "06/10/2026",
+    "spend": "3207",
+    "impressions": 5195,
+    "clicks": 287,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "06/10/2026",
+    "spend": "1696",
+    "impressions": 1561,
+    "clicks": 441,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "06/10/2026",
+    "spend": "4436",
+    "impressions": 6014,
+    "clicks": 297,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "06/10/2026",
+    "spend": "3462",
+    "impressions": 5619,
+    "clicks": 647,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "06/10/2026",
+    "spend": "1893",
+    "impressions": 8511,
+    "clicks": 416,
+    "updated_at": "2026-10-06T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "2026-10-07",
+    "spend": "4462",
+    "impressions": 4145,
+    "clicks": 154,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "2026-10-07",
+    "spend": "4574",
+    "impressions": 2716,
+    "clicks": 582,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "2026-10-07",
+    "spend": "4549",
+    "impressions": 5425,
+    "clicks": 651,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "2026-10-07",
+    "spend": "4433",
+    "impressions": 2307,
+    "clicks": 529,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "2026-10-07",
+    "spend": "4476",
+    "impressions": 4588,
+    "clicks": 327,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "2026-10-07",
+    "spend": "4022",
+    "impressions": 1259,
+    "clicks": 686,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "2026-10-07",
+    "spend": "4465",
+    "impressions": 6983,
+    "clicks": 529,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "2026-10-07",
+    "spend": "1202",
+    "impressions": 7685,
+    "clicks": 499,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "2026-10-07",
+    "spend": "1071",
+    "impressions": 7271,
+    "clicks": 375,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "2026-10-07",
+    "spend": "4770",
+    "impressions": 8741,
+    "clicks": 217,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "2026-10-07",
+    "spend": "2326",
+    "impressions": 1678,
+    "clicks": 656,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "2026-10-07",
+    "spend": "3478",
+    "impressions": 4007,
+    "clicks": 366,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "2026-10-07",
+    "spend": "2343",
+    "impressions": 2967,
+    "clicks": 105,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "2026-10-07",
+    "spend": "3065",
+    "impressions": 3815,
+    "clicks": 359,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "2026-10-07",
+    "spend": "1937",
+    "impressions": 4962,
+    "clicks": 658,
+    "updated_at": "2026-10-07T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "08/10/2026",
+    "spend": "551",
+    "impressions": 3444,
+    "clicks": 43,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "08/10/2026",
+    "spend": "2160",
+    "impressions": 8007,
+    "clicks": 8009,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "08/10/2026",
+    "spend": "1227",
+    "impressions": 8958,
+    "clicks": 626,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "08/10/2026",
+    "spend": "1275",
+    "impressions": 5356,
+    "clicks": 235,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "08/10/2026",
+    "spend": "4199",
+    "impressions": 2616,
+    "clicks": 662,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "08/10/2026",
+    "spend": "2327",
+    "impressions": 4479,
+    "clicks": 482,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "08/10/2026",
+    "spend": "2414",
+    "impressions": 1549,
+    "clicks": 436,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "08/10/2026",
+    "spend": "3513",
+    "impressions": 2275,
+    "clicks": 92,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "08/10/2026",
+    "spend": "641",
+    "impressions": 5497,
+    "clicks": 116,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "08/10/2026",
+    "spend": "1717",
+    "impressions": 1954,
+    "clicks": 653,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "08/10/2026",
+    "spend": "2332",
+    "impressions": 6887,
+    "clicks": 251,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "08/10/2026",
+    "spend": "3466",
+    "impressions": 6554,
+    "clicks": 90,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "08/10/2026",
+    "spend": "4499",
+    "impressions": 2929,
+    "clicks": 206,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "08/10/2026",
+    "spend": "4768",
+    "impressions": 5139,
+    "clicks": 502,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "08/10/2026",
+    "spend": "2862",
+    "impressions": 3063,
+    "clicks": 658,
+    "updated_at": "2026-10-08T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "FESTIVE FINDS 01 ",
+    "platform": "google",
+    "date": "2026-10-09",
+    "spend": "1333",
+    "impressions": 1516,
+    "clicks": 427,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "EVERYDAY ESSENTIALS 02 ",
+    "platform": "meta",
+    "date": "2026-10-09",
+    "spend": "4639",
+    "impressions": 1961,
+    "clicks": 49,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "SUMMER EDIT 03 ",
+    "platform": "google",
+    "date": "2026-10-09",
+    "spend": "865",
+    "impressions": 8334,
+    "clicks": 612,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "FESTIVE FINDS 04 ",
+    "platform": "meta",
+    "date": "2026-10-09",
+    "spend": "962",
+    "impressions": 1093,
+    "clicks": 183,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "EVERYDAY ESSENTIALS 05 ",
+    "platform": "google",
+    "date": "2026-10-09",
+    "spend": "4831",
+    "impressions": 4953,
+    "clicks": 226,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "SUMMER EDIT 06 ",
+    "platform": "meta",
+    "date": "2026-10-09",
+    "spend": "4196",
+    "impressions": 2101,
+    "clicks": 668,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "FESTIVE FINDS 07 ",
+    "platform": "google",
+    "date": "2026-10-09",
+    "spend": "1262",
+    "impressions": 7341,
+    "clicks": 517,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "EVERYDAY ESSENTIALS 08 ",
+    "platform": "meta",
+    "date": "2026-10-09",
+    "spend": "3760",
+    "impressions": 3854,
+    "clicks": 392,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "SUMMER EDIT 09 ",
+    "platform": "google",
+    "date": "2026-10-09",
+    "spend": "1866",
+    "impressions": 3742,
+    "clicks": 444,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "FESTIVE FINDS 10 ",
+    "platform": "meta",
+    "date": "2026-10-09",
+    "spend": "2486",
+    "impressions": 1297,
+    "clicks": 437,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "EVERYDAY ESSENTIALS 11 ",
+    "platform": "google",
+    "date": "2026-10-09",
+    "spend": "2326",
+    "impressions": 1394,
+    "clicks": 519,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "SUMMER EDIT 12 ",
+    "platform": "meta",
+    "date": "2026-10-09",
+    "spend": "1791",
+    "impressions": 1437,
+    "clicks": 101,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "FESTIVE FINDS 13 ",
+    "platform": "google",
+    "date": "2026-10-09",
+    "spend": "2395",
+    "impressions": 7870,
+    "clicks": 402,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "EVERYDAY ESSENTIALS 14 ",
+    "platform": "meta",
+    "date": "2026-10-09",
+    "spend": "4905",
+    "impressions": 3165,
+    "clicks": 235,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "SUMMER EDIT 15 ",
+    "platform": "google",
+    "date": "2026-10-09",
+    "spend": "618",
+    "impressions": 1786,
+    "clicks": 88,
+    "updated_at": "2026-10-09T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "10/10/2026",
+    "spend": "1665",
+    "impressions": 1542,
+    "clicks": 308,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "10/10/2026",
+    "spend": "2018",
+    "impressions": 7646,
+    "clicks": 355,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "10/10/2026",
+    "spend": "4212",
+    "impressions": 8125,
+    "clicks": 575,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "10/10/2026",
+    "spend": "1670",
+    "impressions": 7044,
+    "clicks": 105,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "10/10/2026",
+    "spend": "3823",
+    "impressions": 8423,
+    "clicks": 374,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "10/10/2026",
+    "spend": "3789",
+    "impressions": 2720,
+    "clicks": 406,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "10/10/2026",
+    "spend": "895",
+    "impressions": 2448,
+    "clicks": 502,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "10/10/2026",
+    "spend": "1441",
+    "impressions": 7420,
+    "clicks": 75,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "10/10/2026",
+    "spend": "906",
+    "impressions": 7284,
+    "clicks": 692,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "10/10/2026",
+    "spend": "2600",
+    "impressions": 4903,
+    "clicks": 692,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "10/10/2026",
+    "spend": "1465",
+    "impressions": 1710,
+    "clicks": 580,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "10/10/2026",
+    "spend": "955",
+    "impressions": 1181,
+    "clicks": 650,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "10/10/2026",
+    "spend": "4884",
+    "impressions": 7927,
+    "clicks": 400,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "10/10/2026",
+    "spend": "709",
+    "impressions": 1430,
+    "clicks": 581,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "10/10/2026",
+    "spend": "2336",
+    "impressions": 7895,
+    "clicks": 45,
+    "updated_at": "2026-10-10T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "2026-10-11",
+    "spend": "3698",
+    "impressions": 1645,
+    "clicks": 595,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "2026-10-11",
+    "spend": "4728",
+    "impressions": 1550,
+    "clicks": 315,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "2026-10-11",
+    "spend": "1817",
+    "impressions": 2669,
+    "clicks": 346,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "2026-10-11",
+    "spend": "1270",
+    "impressions": 7696,
+    "clicks": 116,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "2026-10-11",
+    "spend": "2888",
+    "impressions": 7967,
+    "clicks": 302,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "2026-10-11",
+    "spend": "4958",
+    "impressions": 4279,
+    "clicks": 139,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "2026-10-11",
+    "spend": "4920",
+    "impressions": 2694,
+    "clicks": 353,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "2026-10-11",
+    "spend": "1095",
+    "impressions": 2615,
+    "clicks": 448,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "2026-10-11",
+    "spend": "3163",
+    "impressions": 6816,
+    "clicks": 383,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "2026-10-11",
+    "spend": "1646",
+    "impressions": 2251,
+    "clicks": 695,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "2026-10-11",
+    "spend": "2729",
+    "impressions": 8581,
+    "clicks": 107,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "2026-10-11",
+    "spend": "518",
+    "impressions": 3051,
+    "clicks": 321,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "2026-10-11",
+    "spend": "4799",
+    "impressions": 8292,
+    "clicks": 48,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "2026-10-11",
+    "spend": "4805",
+    "impressions": 4548,
+    "clicks": 117,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "2026-10-11",
+    "spend": "3031",
+    "impressions": 3357,
+    "clicks": 223,
+    "updated_at": "2026-10-11T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "12/10/2026",
+    "spend": "3153",
+    "impressions": 2517,
+    "clicks": 206,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "12/10/2026",
+    "spend": "4257",
+    "impressions": 5346,
+    "clicks": 549,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "12/10/2026",
+    "spend": "3251",
+    "impressions": 3215,
+    "clicks": 372,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "12/10/2026",
+    "spend": "3829",
+    "impressions": 5840,
+    "clicks": 188,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "12/10/2026",
+    "spend": "528",
+    "impressions": 3077,
+    "clicks": 631,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "12/10/2026",
+    "spend": "618",
+    "impressions": 4138,
+    "clicks": 213,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "12/10/2026",
+    "spend": "3227",
+    "impressions": 2618,
+    "clicks": 98,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "12/10/2026",
+    "spend": "1917",
+    "impressions": 1102,
+    "clicks": 137,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "12/10/2026",
+    "spend": "2968",
+    "impressions": 6700,
+    "clicks": 213,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "12/10/2026",
+    "spend": "4925",
+    "impressions": 4911,
+    "clicks": 217,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "12/10/2026",
+    "spend": "4328",
+    "impressions": 5118,
+    "clicks": 294,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "12/10/2026",
+    "spend": "1852",
+    "impressions": 4372,
+    "clicks": 532,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "12/10/2026",
+    "spend": "1364",
+    "impressions": 8870,
+    "clicks": 103,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "12/10/2026",
+    "spend": "4927",
+    "impressions": 7692,
+    "clicks": 471,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "12/10/2026",
+    "spend": "1913",
+    "impressions": 5653,
+    "clicks": 499,
+    "updated_at": "2026-10-12T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "FESTIVE FINDS 01 ",
+    "platform": "google",
+    "date": "2026-10-13",
+    "spend": "1075",
+    "impressions": 5812,
+    "clicks": 538,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "EVERYDAY ESSENTIALS 02 ",
+    "platform": "meta",
+    "date": "2026-10-13",
+    "spend": "3890",
+    "impressions": 6803,
+    "clicks": 556,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "SUMMER EDIT 03 ",
+    "platform": "google",
+    "date": "2026-10-13",
+    "spend": "1748",
+    "impressions": 7036,
+    "clicks": 163,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "FESTIVE FINDS 04 ",
+    "platform": "meta",
+    "date": "2026-10-13",
+    "spend": "4211",
+    "impressions": 8725,
+    "clicks": 643,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "EVERYDAY ESSENTIALS 05 ",
+    "platform": "google",
+    "date": "2026-10-13",
+    "spend": "4631",
+    "impressions": 3013,
+    "clicks": 133,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "SUMMER EDIT 06 ",
+    "platform": "meta",
+    "date": "2026-10-13",
+    "spend": "4543",
+    "impressions": 7218,
+    "clicks": 120,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "FESTIVE FINDS 07 ",
+    "platform": "google",
+    "date": "2026-10-13",
+    "spend": "4776",
+    "impressions": 6865,
+    "clicks": 331,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "EVERYDAY ESSENTIALS 08 ",
+    "platform": "meta",
+    "date": "2026-10-13",
+    "spend": "689",
+    "impressions": 8019,
+    "clicks": 403,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "SUMMER EDIT 09 ",
+    "platform": "google",
+    "date": "2026-10-13",
+    "spend": "806",
+    "impressions": 8102,
+    "clicks": 507,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "FESTIVE FINDS 10 ",
+    "platform": "meta",
+    "date": "2026-10-13",
+    "spend": "4809",
+    "impressions": 7079,
+    "clicks": 372,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "EVERYDAY ESSENTIALS 11 ",
+    "platform": "google",
+    "date": "2026-10-13",
+    "spend": "3952",
+    "impressions": 2577,
+    "clicks": 380,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "SUMMER EDIT 12 ",
+    "platform": "meta",
+    "date": "2026-10-13",
+    "spend": "2244",
+    "impressions": 6093,
+    "clicks": 151,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "FESTIVE FINDS 13 ",
+    "platform": "google",
+    "date": "2026-10-13",
+    "spend": "4498",
+    "impressions": 3320,
+    "clicks": 35,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "EVERYDAY ESSENTIALS 14 ",
+    "platform": "meta",
+    "date": "2026-10-13",
+    "spend": "3804",
+    "impressions": 2074,
+    "clicks": 183,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "SUMMER EDIT 15 ",
+    "platform": "google",
+    "date": "2026-10-13",
+    "spend": "2817",
+    "impressions": 1017,
+    "clicks": 460,
+    "updated_at": "2026-10-13T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "14/10/2026",
+    "spend": "3565",
+    "impressions": 4144,
+    "clicks": 163,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "14/10/2026",
+    "spend": "4097",
+    "impressions": 3963,
+    "clicks": 471,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "14/10/2026",
+    "spend": "1657",
+    "impressions": 7753,
+    "clicks": 198,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "14/10/2026",
+    "spend": "4568",
+    "impressions": 2626,
+    "clicks": 346,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "14/10/2026",
+    "spend": "4299",
+    "impressions": 4414,
+    "clicks": 142,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "14/10/2026",
+    "spend": "1349",
+    "impressions": 2818,
+    "clicks": 691,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "14/10/2026",
+    "spend": "1909",
+    "impressions": 6120,
+    "clicks": 99,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "14/10/2026",
+    "spend": "3953",
+    "impressions": 7244,
+    "clicks": 552,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "14/10/2026",
+    "spend": "1939",
+    "impressions": 7389,
+    "clicks": 110,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "14/10/2026",
+    "spend": "1484",
+    "impressions": 2883,
+    "clicks": 602,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "14/10/2026",
+    "spend": "3628",
+    "impressions": 1638,
+    "clicks": 447,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "14/10/2026",
+    "spend": "2926",
+    "impressions": 4703,
+    "clicks": 499,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "14/10/2026",
+    "spend": "4095",
+    "impressions": 3638,
+    "clicks": 108,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "14/10/2026",
+    "spend": "3941",
+    "impressions": 2631,
+    "clicks": 134,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "14/10/2026",
+    "spend": "3208",
+    "impressions": 3277,
+    "clicks": 354,
+    "updated_at": "2026-10-14T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "2026-10-15",
+    "spend": "4212",
+    "impressions": 5413,
+    "clicks": 361,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "2026-10-15",
+    "spend": "1581",
+    "impressions": 7019,
+    "clicks": 80,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "2026-10-15",
+    "spend": "3366",
+    "impressions": 8782,
+    "clicks": 555,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "2026-10-15",
+    "spend": "4826",
+    "impressions": 2602,
+    "clicks": 66,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "2026-10-15",
+    "spend": "881",
+    "impressions": 2367,
+    "clicks": 416,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "2026-10-15",
+    "spend": "1677",
+    "impressions": 3744,
+    "clicks": 294,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "2026-10-15",
+    "spend": "1063",
+    "impressions": 8602,
+    "clicks": 513,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "2026-10-15",
+    "spend": "1468",
+    "impressions": 2699,
+    "clicks": 469,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "2026-10-15",
+    "spend": "4385",
+    "impressions": 1839,
+    "clicks": 666,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "2026-10-15",
+    "spend": "2652",
+    "impressions": 6483,
+    "clicks": 49,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "2026-10-15",
+    "spend": "1192",
+    "impressions": 2997,
+    "clicks": 382,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "2026-10-15",
+    "spend": "4047",
+    "impressions": 2661,
+    "clicks": 241,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "2026-10-15",
+    "spend": "3671",
+    "impressions": 4758,
+    "clicks": 323,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "2026-10-15",
+    "spend": "4162",
+    "impressions": 1719,
+    "clicks": 690,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "2026-10-15",
+    "spend": "3112",
+    "impressions": 4126,
+    "clicks": 310,
+    "updated_at": "2026-10-15T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "16/10/2026",
+    "spend": "4987",
+    "impressions": 7368,
+    "clicks": 514,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "16/10/2026",
+    "spend": "3097",
+    "impressions": 8996,
+    "clicks": 345,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "16/10/2026",
+    "spend": "1398",
+    "impressions": 2873,
+    "clicks": 484,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "16/10/2026",
+    "spend": "2923",
+    "impressions": 3074,
+    "clicks": 646,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "16/10/2026",
+    "spend": "4341",
+    "impressions": 8415,
+    "clicks": 151,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "16/10/2026",
+    "spend": "4156",
+    "impressions": 3018,
+    "clicks": 149,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "16/10/2026",
+    "spend": "3984",
+    "impressions": 4294,
+    "clicks": 691,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "16/10/2026",
+    "spend": "4610",
+    "impressions": 2218,
+    "clicks": 119,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "16/10/2026",
+    "spend": "3411",
+    "impressions": 7354,
+    "clicks": 618,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "16/10/2026",
+    "spend": "855",
+    "impressions": 2407,
+    "clicks": 455,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "16/10/2026",
+    "spend": "2001",
+    "impressions": 8018,
+    "clicks": 108,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "16/10/2026",
+    "spend": "1394",
+    "impressions": 1319,
+    "clicks": 72,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "16/10/2026",
+    "spend": "3885",
+    "impressions": 2465,
+    "clicks": 697,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "16/10/2026",
+    "spend": "4330",
+    "impressions": 6533,
+    "clicks": 58,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "16/10/2026",
+    "spend": "2303",
+    "impressions": 6629,
+    "clicks": 226,
+    "updated_at": "2026-10-16T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "FESTIVE FINDS 01 ",
+    "platform": "google",
+    "date": "2026-10-17",
+    "spend": "3062",
+    "impressions": 4624,
+    "clicks": 664,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "EVERYDAY ESSENTIALS 02 ",
+    "platform": "meta",
+    "date": "2026-10-17",
+    "spend": "2189",
+    "impressions": 2540,
+    "clicks": 576,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "SUMMER EDIT 03 ",
+    "platform": "google",
+    "date": "2026-10-17",
+    "spend": "2098",
+    "impressions": 1974,
+    "clicks": 684,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "FESTIVE FINDS 04 ",
+    "platform": "meta",
+    "date": "2026-10-17",
+    "spend": "1646",
+    "impressions": 2358,
+    "clicks": 490,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "EVERYDAY ESSENTIALS 05 ",
+    "platform": "google",
+    "date": "2026-10-17",
+    "spend": "1852",
+    "impressions": 4376,
+    "clicks": 575,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "SUMMER EDIT 06 ",
+    "platform": "meta",
+    "date": "2026-10-17",
+    "spend": "3837",
+    "impressions": 5938,
+    "clicks": 399,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "FESTIVE FINDS 07 ",
+    "platform": "google",
+    "date": "2026-10-17",
+    "spend": "4316",
+    "impressions": 3058,
+    "clicks": 351,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "EVERYDAY ESSENTIALS 08 ",
+    "platform": "meta",
+    "date": "2026-10-17",
+    "spend": "3389",
+    "impressions": 5304,
+    "clicks": 501,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "SUMMER EDIT 09 ",
+    "platform": "google",
+    "date": "2026-10-17",
+    "spend": "1604",
+    "impressions": 3903,
+    "clicks": 135,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "FESTIVE FINDS 10 ",
+    "platform": "meta",
+    "date": "2026-10-17",
+    "spend": "3547",
+    "impressions": 5811,
+    "clicks": 458,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "EVERYDAY ESSENTIALS 11 ",
+    "platform": "google",
+    "date": "2026-10-17",
+    "spend": "3282",
+    "impressions": 2700,
+    "clicks": 38,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "SUMMER EDIT 12 ",
+    "platform": "meta",
+    "date": "2026-10-17",
+    "spend": "4886",
+    "impressions": 4924,
+    "clicks": 232,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "FESTIVE FINDS 13 ",
+    "platform": "google",
+    "date": "2026-10-17",
+    "spend": "4411",
+    "impressions": 2653,
+    "clicks": 348,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "EVERYDAY ESSENTIALS 14 ",
+    "platform": "meta",
+    "date": "2026-10-17",
+    "spend": "4636",
+    "impressions": 3339,
+    "clicks": 410,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "SUMMER EDIT 15 ",
+    "platform": "google",
+    "date": "2026-10-17",
+    "spend": "2324",
+    "impressions": 1199,
+    "clicks": 327,
+    "updated_at": "2026-10-17T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "18/10/2026",
+    "spend": "579",
+    "impressions": 4312,
+    "clicks": 653,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "18/10/2026",
+    "spend": "2040",
+    "impressions": 7349,
+    "clicks": 567,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "18/10/2026",
+    "spend": "2975",
+    "impressions": 4439,
+    "clicks": 649,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "18/10/2026",
+    "spend": "2165",
+    "impressions": 8995,
+    "clicks": 573,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "18/10/2026",
+    "spend": "1582",
+    "impressions": 1217,
+    "clicks": 198,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "18/10/2026",
+    "spend": "1913",
+    "impressions": 5836,
+    "clicks": 363,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "18/10/2026",
+    "spend": "4165",
+    "impressions": 4362,
+    "clicks": 95,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "18/10/2026",
+    "spend": "1684",
+    "impressions": 4872,
+    "clicks": 476,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "18/10/2026",
+    "spend": "4703",
+    "impressions": 6742,
+    "clicks": 497,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "18/10/2026",
+    "spend": "3027",
+    "impressions": 7807,
+    "clicks": 224,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "18/10/2026",
+    "spend": "3446",
+    "impressions": 3523,
+    "clicks": 111,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "18/10/2026",
+    "spend": "4263",
+    "impressions": 7320,
+    "clicks": 467,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "18/10/2026",
+    "spend": "1470",
+    "impressions": 2749,
+    "clicks": 186,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "18/10/2026",
+    "spend": "3842",
+    "impressions": 3779,
+    "clicks": 133,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "18/10/2026",
+    "spend": "₹3,417.50",
+    "impressions": 2778,
+    "clicks": 348,
+    "updated_at": "2026-10-18T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "2026-10-19",
+    "spend": "4384",
+    "impressions": 3443,
+    "clicks": 500,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "2026-10-19",
+    "spend": "2979",
+    "impressions": 4647,
+    "clicks": 451,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "2026-10-19",
+    "spend": "1160",
+    "impressions": 6875,
+    "clicks": 501,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "2026-10-19",
+    "spend": "1500",
+    "impressions": 5769,
+    "clicks": 599,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "2026-10-19",
+    "spend": "4590",
+    "impressions": 7609,
+    "clicks": 521,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "2026-10-19",
+    "spend": "4436",
+    "impressions": 1468,
+    "clicks": 159,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "2026-10-19",
+    "spend": "2866",
+    "impressions": 3711,
+    "clicks": 569,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "2026-10-19",
+    "spend": "775",
+    "impressions": 6645,
+    "clicks": 450,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "2026-10-19",
+    "spend": "2804",
+    "impressions": 5921,
+    "clicks": 494,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "2026-10-19",
+    "spend": "4667",
+    "impressions": 7297,
+    "clicks": 533,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "2026-10-19",
+    "spend": "2987",
+    "impressions": 8897,
+    "clicks": 89,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "2026-10-19",
+    "spend": "2880",
+    "impressions": 4449,
+    "clicks": 31,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "2026-10-19",
+    "spend": "1938",
+    "impressions": 4318,
+    "clicks": 89,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "2026-10-19",
+    "spend": "₹2,565.50",
+    "impressions": 2689,
+    "clicks": 91,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "2026-10-19",
+    "spend": "2717",
+    "impressions": 7356,
+    "clicks": 684,
+    "updated_at": "2026-10-19T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "20/10/2026",
+    "spend": "1189",
+    "impressions": 1296,
+    "clicks": 555,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "20/10/2026",
+    "spend": "4966",
+    "impressions": 6009,
+    "clicks": 632,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "20/10/2026",
+    "spend": "3020",
+    "impressions": 6394,
+    "clicks": 558,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "20/10/2026",
+    "spend": "3557",
+    "impressions": 5475,
+    "clicks": 444,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "20/10/2026",
+    "spend": "621",
+    "impressions": 3614,
+    "clicks": 541,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "20/10/2026",
+    "spend": "3759",
+    "impressions": 3610,
+    "clicks": 101,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "20/10/2026",
+    "spend": "956",
+    "impressions": 6929,
+    "clicks": 694,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "20/10/2026",
+    "spend": "875",
+    "impressions": 7977,
+    "clicks": 376,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "20/10/2026",
+    "spend": "1466",
+    "impressions": 1185,
+    "clicks": 629,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "20/10/2026",
+    "spend": "4955",
+    "impressions": 1692,
+    "clicks": 88,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "20/10/2026",
+    "spend": "1562",
+    "impressions": 6554,
+    "clicks": 215,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "20/10/2026",
+    "spend": "4328",
+    "impressions": 8311,
+    "clicks": 194,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "20/10/2026",
+    "spend": "₹2,277.50",
+    "impressions": 2637,
+    "clicks": 346,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "20/10/2026",
+    "spend": "4754",
+    "impressions": 3091,
+    "clicks": 93,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "20/10/2026",
+    "spend": "2952",
+    "impressions": 7034,
+    "clicks": 273,
+    "updated_at": "2026-10-20T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "FESTIVE FINDS 01 ",
+    "platform": "google",
+    "date": "2026-10-21",
+    "spend": "2109",
+    "impressions": 4554,
+    "clicks": 649,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "EVERYDAY ESSENTIALS 02 ",
+    "platform": "meta",
+    "date": "2026-10-21",
+    "spend": "3097",
+    "impressions": 2855,
+    "clicks": 145,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "SUMMER EDIT 03 ",
+    "platform": "google",
+    "date": "2026-10-21",
+    "spend": "937",
+    "impressions": 4835,
+    "clicks": 309,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "FESTIVE FINDS 04 ",
+    "platform": "meta",
+    "date": "2026-10-21",
+    "spend": "2310",
+    "impressions": 7851,
+    "clicks": 61,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "EVERYDAY ESSENTIALS 05 ",
+    "platform": "google",
+    "date": "2026-10-21",
+    "spend": "4210",
+    "impressions": 5913,
+    "clicks": 577,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "SUMMER EDIT 06 ",
+    "platform": "meta",
+    "date": "2026-10-21",
+    "spend": "726",
+    "impressions": 3705,
+    "clicks": 609,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "FESTIVE FINDS 07 ",
+    "platform": "google",
+    "date": "2026-10-21",
+    "spend": "1058",
+    "impressions": 5837,
+    "clicks": 512,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "EVERYDAY ESSENTIALS 08 ",
+    "platform": "meta",
+    "date": "2026-10-21",
+    "spend": "2929",
+    "impressions": 6322,
+    "clicks": 661,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "SUMMER EDIT 09 ",
+    "platform": "google",
+    "date": "2026-10-21",
+    "spend": "654",
+    "impressions": 8846,
+    "clicks": 461,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "FESTIVE FINDS 10 ",
+    "platform": "meta",
+    "date": "2026-10-21",
+    "spend": "4426",
+    "impressions": 1954,
+    "clicks": 125,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "EVERYDAY ESSENTIALS 11 ",
+    "platform": "google",
+    "date": "2026-10-21",
+    "spend": "3569",
+    "impressions": 6743,
+    "clicks": 612,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "SUMMER EDIT 12 ",
+    "platform": "meta",
+    "date": "2026-10-21",
+    "spend": "₹2,860.50",
+    "impressions": 7102,
+    "clicks": 263,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "FESTIVE FINDS 13 ",
+    "platform": "google",
+    "date": "2026-10-21",
+    "spend": "3950",
+    "impressions": 5736,
+    "clicks": 302,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "EVERYDAY ESSENTIALS 14 ",
+    "platform": "meta",
+    "date": "2026-10-21",
+    "spend": "1953",
+    "impressions": 2695,
+    "clicks": 225,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "SUMMER EDIT 15 ",
+    "platform": "google",
+    "date": "2026-10-21",
+    "spend": "4527",
+    "impressions": 7982,
+    "clicks": 92,
+    "updated_at": "2026-10-21T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "22/10/2026",
+    "spend": "4475",
+    "impressions": 7446,
+    "clicks": 119,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "22/10/2026",
+    "spend": "4060",
+    "impressions": 8800,
+    "clicks": 91,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "22/10/2026",
+    "spend": "821",
+    "impressions": 3782,
+    "clicks": 626,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "22/10/2026",
+    "spend": "774",
+    "impressions": 8274,
+    "clicks": 228,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "22/10/2026",
+    "spend": "1432",
+    "impressions": 4529,
+    "clicks": 444,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "22/10/2026",
+    "spend": "1615",
+    "impressions": 3384,
+    "clicks": 486,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "22/10/2026",
+    "spend": "736",
+    "impressions": 1250,
+    "clicks": 544,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "22/10/2026",
+    "spend": "754",
+    "impressions": 2888,
+    "clicks": 129,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "22/10/2026",
+    "spend": "2090",
+    "impressions": 4448,
+    "clicks": 109,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "22/10/2026",
+    "spend": "2920",
+    "impressions": 5122,
+    "clicks": 587,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "22/10/2026",
+    "spend": "₹2,307.50",
+    "impressions": 5249,
+    "clicks": 415,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "22/10/2026",
+    "spend": "1427",
+    "impressions": 3390,
+    "clicks": 517,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "22/10/2026",
+    "spend": "698",
+    "impressions": 2488,
+    "clicks": 32,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "22/10/2026",
+    "spend": "1585",
+    "impressions": 3960,
+    "clicks": 120,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "22/10/2026",
+    "spend": "2170",
+    "impressions": 6457,
+    "clicks": 71,
+    "updated_at": "2026-10-22T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "2026-10-23",
+    "spend": "1784",
+    "impressions": 6680,
+    "clicks": 523,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "2026-10-23",
+    "spend": "1316",
+    "impressions": 1271,
+    "clicks": 556,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "2026-10-23",
+    "spend": "1045",
+    "impressions": 1989,
+    "clicks": 110,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "2026-10-23",
+    "spend": "1904",
+    "impressions": 4772,
+    "clicks": 685,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "2026-10-23",
+    "spend": "1888",
+    "impressions": 4226,
+    "clicks": 425,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "2026-10-23",
+    "spend": "4002",
+    "impressions": 6169,
+    "clicks": 88,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "2026-10-23",
+    "spend": "4308",
+    "impressions": 8636,
+    "clicks": 667,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "2026-10-23",
+    "spend": "3138",
+    "impressions": 5705,
+    "clicks": 35,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "2026-10-23",
+    "spend": "3845",
+    "impressions": 1901,
+    "clicks": 661,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "2026-10-23",
+    "spend": "₹3,466.50",
+    "impressions": 4415,
+    "clicks": 332,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "2026-10-23",
+    "spend": "2440",
+    "impressions": 8236,
+    "clicks": 48,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "2026-10-23",
+    "spend": "519",
+    "impressions": 5830,
+    "clicks": 352,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "2026-10-23",
+    "spend": "4651",
+    "impressions": 5158,
+    "clicks": 464,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "2026-10-23",
+    "spend": "4422",
+    "impressions": 7930,
+    "clicks": 431,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "2026-10-23",
+    "spend": "3004",
+    "impressions": 8130,
+    "clicks": 185,
+    "updated_at": "2026-10-23T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "24/10/2026",
+    "spend": "926",
+    "impressions": 5983,
+    "clicks": 296,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "24/10/2026",
+    "spend": "3173",
+    "impressions": 3708,
+    "clicks": 341,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "24/10/2026",
+    "spend": "2282",
+    "impressions": 7460,
+    "clicks": 329,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "24/10/2026",
+    "spend": "4049",
+    "impressions": 4762,
+    "clicks": 304,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "24/10/2026",
+    "spend": "4653",
+    "impressions": 3319,
+    "clicks": 117,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "24/10/2026",
+    "spend": "2664",
+    "impressions": 5267,
+    "clicks": 322,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "24/10/2026",
+    "spend": "3833",
+    "impressions": 3706,
+    "clicks": 653,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "24/10/2026",
+    "spend": "2144",
+    "impressions": 7349,
+    "clicks": 490,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "24/10/2026",
+    "spend": "₹1,512.50",
+    "impressions": 8994,
+    "clicks": 249,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "24/10/2026",
+    "spend": "1882",
+    "impressions": 7050,
+    "clicks": 546,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "24/10/2026",
+    "spend": "1596",
+    "impressions": 1325,
+    "clicks": 85,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "24/10/2026",
+    "spend": "4816",
+    "impressions": 5747,
+    "clicks": 33,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "24/10/2026",
+    "spend": "3384",
+    "impressions": 1943,
+    "clicks": 395,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "24/10/2026",
+    "spend": "3491",
+    "impressions": 4984,
+    "clicks": 592,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "24/10/2026",
+    "spend": "3285",
+    "impressions": 7665,
+    "clicks": 577,
+    "updated_at": "2026-10-24T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "FESTIVE FINDS 01 ",
+    "platform": "google",
+    "date": "2026-10-25",
+    "spend": "2382",
+    "impressions": 2362,
+    "clicks": 70,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "EVERYDAY ESSENTIALS 02 ",
+    "platform": "meta",
+    "date": "2026-10-25",
+    "spend": "1652",
+    "impressions": 7119,
+    "clicks": 295,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "SUMMER EDIT 03 ",
+    "platform": "google",
+    "date": "2026-10-25",
+    "spend": "959",
+    "impressions": 4049,
+    "clicks": 333,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "FESTIVE FINDS 04 ",
+    "platform": "meta",
+    "date": "2026-10-25",
+    "spend": "2018",
+    "impressions": 2509,
+    "clicks": 621,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "EVERYDAY ESSENTIALS 05 ",
+    "platform": "google",
+    "date": "2026-10-25",
+    "spend": "4748",
+    "impressions": 6848,
+    "clicks": 612,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "SUMMER EDIT 06 ",
+    "platform": "meta",
+    "date": "2026-10-25",
+    "spend": "3602",
+    "impressions": 2224,
+    "clicks": 113,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "FESTIVE FINDS 07 ",
+    "platform": "google",
+    "date": "2026-10-25",
+    "spend": "2150",
+    "impressions": 5125,
+    "clicks": 354,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "EVERYDAY ESSENTIALS 08 ",
+    "platform": "meta",
+    "date": "2026-10-25",
+    "spend": "₹4,241.50",
+    "impressions": 3156,
+    "clicks": 95,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "SUMMER EDIT 09 ",
+    "platform": "google",
+    "date": "2026-10-25",
+    "spend": "1417",
+    "impressions": 2133,
+    "clicks": 445,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "FESTIVE FINDS 10 ",
+    "platform": "meta",
+    "date": "2026-10-25",
+    "spend": "3738",
+    "impressions": 6389,
+    "clicks": 536,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "EVERYDAY ESSENTIALS 11 ",
+    "platform": "google",
+    "date": "2026-10-25",
+    "spend": "2995",
+    "impressions": 2330,
+    "clicks": 167,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "SUMMER EDIT 12 ",
+    "platform": "meta",
+    "date": "2026-10-25",
+    "spend": "4994",
+    "impressions": 2650,
+    "clicks": 329,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "FESTIVE FINDS 13 ",
+    "platform": "google",
+    "date": "2026-10-25",
+    "spend": "3608",
+    "impressions": 6104,
+    "clicks": 649,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "EVERYDAY ESSENTIALS 14 ",
+    "platform": "meta",
+    "date": "2026-10-25",
+    "spend": "1689",
+    "impressions": 2566,
+    "clicks": 150,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "SUMMER EDIT 15 ",
+    "platform": "google",
+    "date": "2026-10-25",
+    "spend": "3320",
+    "impressions": 3851,
+    "clicks": 543,
+    "updated_at": "2026-10-25T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "26/10/2026",
+    "spend": "2836",
+    "impressions": 1387,
+    "clicks": 277,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "26/10/2026",
+    "spend": "3065",
+    "impressions": 7963,
+    "clicks": 638,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "26/10/2026",
+    "spend": "594",
+    "impressions": 3984,
+    "clicks": 663,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "26/10/2026",
+    "spend": "1274",
+    "impressions": 8405,
+    "clicks": 473,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "26/10/2026",
+    "spend": "2200",
+    "impressions": 7904,
+    "clicks": 505,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "26/10/2026",
+    "spend": "1397",
+    "impressions": 1289,
+    "clicks": 449,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "26/10/2026",
+    "spend": "₹1,171.50",
+    "impressions": 6278,
+    "clicks": 445,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "26/10/2026",
+    "spend": "1100",
+    "impressions": 3097,
+    "clicks": 411,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "26/10/2026",
+    "spend": "3475",
+    "impressions": 6119,
+    "clicks": 204,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "26/10/2026",
+    "spend": "1591",
+    "impressions": 5915,
+    "clicks": 367,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "26/10/2026",
+    "spend": "3116",
+    "impressions": 4794,
+    "clicks": 343,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "26/10/2026",
+    "spend": "853",
+    "impressions": 6979,
+    "clicks": 644,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "26/10/2026",
+    "spend": "3022",
+    "impressions": 2146,
+    "clicks": 185,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "26/10/2026",
+    "spend": "4884",
+    "impressions": 6703,
+    "clicks": 122,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "26/10/2026",
+    "spend": "2903",
+    "impressions": 5121,
+    "clicks": 101,
+    "updated_at": "2026-10-26T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "2026-10-27",
+    "spend": "4207",
+    "impressions": 8645,
+    "clicks": 35,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "2026-10-27",
+    "spend": "3905",
+    "impressions": 8311,
+    "clicks": 336,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "2026-10-27",
+    "spend": "1783",
+    "impressions": 7327,
+    "clicks": 477,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "2026-10-27",
+    "spend": "2080",
+    "impressions": 6154,
+    "clicks": 342,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "2026-10-27",
+    "spend": "605",
+    "impressions": 7835,
+    "clicks": 100,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "2026-10-27",
+    "spend": "₹2,030.50",
+    "impressions": 3742,
+    "clicks": 644,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "2026-10-27",
+    "spend": "658",
+    "impressions": 3496,
+    "clicks": 531,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "2026-10-27",
+    "spend": "3404",
+    "impressions": 7921,
+    "clicks": 331,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "2026-10-27",
+    "spend": "4113",
+    "impressions": 8791,
+    "clicks": 375,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "2026-10-27",
+    "spend": "2217",
+    "impressions": 8512,
+    "clicks": 61,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "2026-10-27",
+    "spend": "2873",
+    "impressions": 3384,
+    "clicks": 501,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "2026-10-27",
+    "spend": "657",
+    "impressions": 5549,
+    "clicks": 487,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "2026-10-27",
+    "spend": "663",
+    "impressions": 4722,
+    "clicks": 637,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "2026-10-27",
+    "spend": "4956",
+    "impressions": 4192,
+    "clicks": 684,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "2026-10-27",
+    "spend": "659",
+    "impressions": 5024,
+    "clicks": 426,
+    "updated_at": "2026-10-27T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "28/10/2026",
+    "spend": "1690",
+    "impressions": 6657,
+    "clicks": 105,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "28/10/2026",
+    "spend": "3049",
+    "impressions": 4136,
+    "clicks": 583,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "28/10/2026",
+    "spend": "598",
+    "impressions": 7592,
+    "clicks": 676,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "28/10/2026",
+    "spend": "4234",
+    "impressions": 8169,
+    "clicks": 57,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "28/10/2026",
+    "spend": "₹2,196.50",
+    "impressions": 7583,
+    "clicks": 538,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "28/10/2026",
+    "spend": "3225",
+    "impressions": 6409,
+    "clicks": 40,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "28/10/2026",
+    "spend": "4837",
+    "impressions": 6803,
+    "clicks": 452,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "28/10/2026",
+    "spend": "1936",
+    "impressions": 3735,
+    "clicks": 611,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "28/10/2026",
+    "spend": "1743",
+    "impressions": 7264,
+    "clicks": 141,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "28/10/2026",
+    "spend": "4739",
+    "impressions": 3530,
+    "clicks": 574,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "28/10/2026",
+    "spend": "1385",
+    "impressions": 2704,
+    "clicks": 277,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "28/10/2026",
+    "spend": "1856",
+    "impressions": 5686,
+    "clicks": 119,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "28/10/2026",
+    "spend": "2700",
+    "impressions": 5869,
+    "clicks": 587,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "28/10/2026",
+    "spend": "4382",
+    "impressions": 2819,
+    "clicks": 155,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "28/10/2026",
+    "spend": "4646",
+    "impressions": 4707,
+    "clicks": 692,
+    "updated_at": "2026-10-28T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "FESTIVE FINDS 01 ",
+    "platform": "google",
+    "date": "2026-10-29",
+    "spend": "4745",
+    "impressions": 7549,
+    "clicks": 169,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "EVERYDAY ESSENTIALS 02 ",
+    "platform": "meta",
+    "date": "2026-10-29",
+    "spend": "3796",
+    "impressions": 7806,
+    "clicks": 456,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "SUMMER EDIT 03 ",
+    "platform": "google",
+    "date": "2026-10-29",
+    "spend": "2143",
+    "impressions": 2119,
+    "clicks": 697,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "FESTIVE FINDS 04 ",
+    "platform": "meta",
+    "date": "2026-10-29",
+    "spend": "₹1,322.50",
+    "impressions": 5739,
+    "clicks": 261,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "EVERYDAY ESSENTIALS 05 ",
+    "platform": "google",
+    "date": "2026-10-29",
+    "spend": "2324",
+    "impressions": 7181,
+    "clicks": 415,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "SUMMER EDIT 06 ",
+    "platform": "meta",
+    "date": "2026-10-29",
+    "spend": "1205",
+    "impressions": 1938,
+    "clicks": 338,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "FESTIVE FINDS 07 ",
+    "platform": "google",
+    "date": "2026-10-29",
+    "spend": "4282",
+    "impressions": 4619,
+    "clicks": 203,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "EVERYDAY ESSENTIALS 08 ",
+    "platform": "meta",
+    "date": "2026-10-29",
+    "spend": "1173",
+    "impressions": 3732,
+    "clicks": 626,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "SUMMER EDIT 09 ",
+    "platform": "google",
+    "date": "2026-10-29",
+    "spend": "545",
+    "impressions": 2341,
+    "clicks": 369,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "FESTIVE FINDS 10 ",
+    "platform": "meta",
+    "date": "2026-10-29",
+    "spend": "4996",
+    "impressions": 6276,
+    "clicks": 469,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "EVERYDAY ESSENTIALS 11 ",
+    "platform": "google",
+    "date": "2026-10-29",
+    "spend": "3913",
+    "impressions": 2086,
+    "clicks": 567,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "SUMMER EDIT 12 ",
+    "platform": "meta",
+    "date": "2026-10-29",
+    "spend": "3634",
+    "impressions": 5398,
+    "clicks": 385,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "FESTIVE FINDS 13 ",
+    "platform": "google",
+    "date": "2026-10-29",
+    "spend": "2153",
+    "impressions": 6091,
+    "clicks": 507,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "EVERYDAY ESSENTIALS 14 ",
+    "platform": "meta",
+    "date": "2026-10-29",
+    "spend": "3643",
+    "impressions": 5209,
+    "clicks": 219,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "SUMMER EDIT 15 ",
+    "platform": "google",
+    "date": "2026-10-29",
+    "spend": "1736",
+    "impressions": 1207,
+    "clicks": 137,
+    "updated_at": "2026-10-29T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp001",
+    "campaign_name": "Festive Finds 01",
+    "platform": "google",
+    "date": "30/10/2026",
+    "spend": "3703",
+    "impressions": 6104,
+    "clicks": 82,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp002",
+    "campaign_name": "Everyday Essentials 02",
+    "platform": "meta",
+    "date": "30/10/2026",
+    "spend": "2855",
+    "impressions": 1654,
+    "clicks": 127,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp003",
+    "campaign_name": "Summer Edit 03",
+    "platform": "google",
+    "date": "30/10/2026",
+    "spend": "₹4,184.50",
+    "impressions": 1304,
+    "clicks": 246,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp004",
+    "campaign_name": "Festive Finds 04",
+    "platform": "meta",
+    "date": "30/10/2026",
+    "spend": "1197",
+    "impressions": 4190,
+    "clicks": 251,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp005",
+    "campaign_name": "Everyday Essentials 05",
+    "platform": "google",
+    "date": "30/10/2026",
+    "spend": "3018",
+    "impressions": 2733,
+    "clicks": 211,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp006",
+    "campaign_name": "Summer Edit 06",
+    "platform": "meta",
+    "date": "30/10/2026",
+    "spend": "4308",
+    "impressions": 1160,
+    "clicks": 641,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp007",
+    "campaign_name": "Festive Finds 07",
+    "platform": "google",
+    "date": "30/10/2026",
+    "spend": "1332",
+    "impressions": 3957,
+    "clicks": 604,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp008",
+    "campaign_name": "Everyday Essentials 08",
+    "platform": "meta",
+    "date": "30/10/2026",
+    "spend": "4557",
+    "impressions": 5349,
+    "clicks": 556,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp009",
+    "campaign_name": "Summer Edit 09",
+    "platform": "google",
+    "date": "30/10/2026",
+    "spend": "3104",
+    "impressions": 7576,
+    "clicks": 201,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp010",
+    "campaign_name": "Festive Finds 10",
+    "platform": "meta",
+    "date": "30/10/2026",
+    "spend": "4117",
+    "impressions": 4252,
+    "clicks": 454,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp011",
+    "campaign_name": "Everyday Essentials 11",
+    "platform": "google",
+    "date": "30/10/2026",
+    "spend": "2026",
+    "impressions": 2313,
+    "clicks": 618,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp012",
+    "campaign_name": "Summer Edit 12",
+    "platform": "meta",
+    "date": "30/10/2026",
+    "spend": "4948",
+    "impressions": 7669,
+    "clicks": 79,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp013",
+    "campaign_name": "Festive Finds 13",
+    "platform": "google",
+    "date": "30/10/2026",
+    "spend": "2516",
+    "impressions": 2260,
+    "clicks": 232,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp014",
+    "campaign_name": "Everyday Essentials 14",
+    "platform": "meta",
+    "date": "30/10/2026",
+    "spend": "3253",
+    "impressions": 6048,
+    "clicks": 155,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  },
+  {
+    "campaign_id": "cmp015",
+    "campaign_name": "Summer Edit 15",
+    "platform": "google",
+    "date": "30/10/2026",
+    "spend": "3360",
+    "impressions": 7093,
+    "clicks": 518,
+    "updated_at": "2026-10-30T23:00:00+00:00"
+  }
+]

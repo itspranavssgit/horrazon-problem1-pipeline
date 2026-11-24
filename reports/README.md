@@ -1,0 +1,50 @@
+# Run report
+
+## Fixture generation
+
+Generated with `python3 -m src.generate_data` (seed 731):
+
+| Source | Records/files |
+| --- | ---: |
+| Ads API fixture | 451 rows across 15 campaigns and 30 dates |
+| CRM | 302 rows across 30 daily CSV files |
+| Store | 181 order snapshots |
+
+## PostgreSQL control totals
+
+Executed with Docker Compose on 2026-11-24. The first successful batch reconciled exactly:
+
+| Source | Read | Loaded | Rejected | Duplicates removed | Check |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Ads | 451 | 449 | 1 | 1 | 451 = 449 + 1 + 1 |
+| CRM | 302 | 283 | 17 | 2 | 302 = 283 + 17 + 2 |
+| Store | 181 | 175 | 5 | 1 | 181 = 175 + 5 + 1 |
+
+The second pipeline pass read zero new rows from all sources. The PostgreSQL idempotency integration test independently reran the pipeline and confirmed the final counts and totals remained unchanged.
+
+| Monetary control | Input batch | Accepted batch | Final mart total |
+| --- | ---: | ---: | ---: |
+| Ads spend (₹) | 1,255,323.50 | 1,249,801.50 | 1,249,801.50 |
+| Store order value (₹) | 291,455.00 | 282,362.00 | 282,362.00 |
+| Store net revenue (₹) | — | — | 263,585.00 |
+
+| Final table | Rows |
+| --- | ---: |
+| `dim_campaign` | 15 |
+| `fact_ad_spend_daily` | 449 |
+| `dim_customer` | 284 |
+| `fact_leads` | 283 |
+| `fact_orders` | 175 |
+| `fact_order_items` | 175 |
+
+Rejected-row summary:
+
+| Source | Rule | Reason | Rows |
+| --- | --- | --- | ---: |
+| Ads | `ads_validity` | Clicks exceed impressions | 1 |
+| CRM | `lead_validity` | Invalid email | 17 |
+| Store | `order_validity` | Order total differs from item sum by more than ₹1 | 5 |
+
+Unmatched records were retained and counted: CRM had 22 without a customer match and 32 without a campaign match; store orders had 41 without a prior matched lead campaign and 0 without a customer match.
+
+Tests: `pytest -q` in the local environment reports 6 passed and 1 skipped (the PostgreSQL test needs a database); running the suite in the Compose container reports **7 passed**, including the two-run PostgreSQL idempotency test.
