@@ -1,83 +1,125 @@
 # Meridian Threads: Unified Marketing Pipeline
 
-An executable synthetic-data ETL assessment project. It ingests a paginated ads REST API, daily CRM CSV exports and a store JSON export into PostgreSQL, preserves the source payloads, validates and standardizes them, then publishes campaign, customer, lead, order and order-item marts.
+## 1. Overview
 
-## Architecture
+- This project builds a small ETL pipeline for fictional Indian clothing brand Meridian Threads.
+- It ingests campaign performance from a paginated ads REST API, leads from daily CRM CSV files, and orders from a store JSON export.
+- It preserves source records, cleans and validates them, and loads PostgreSQL tables for reporting and modeling.
+- Its marts support campaign spend, leads, orders, revenue, CAC, and ROAS analysis.
+- The repository includes deterministic synthetic data, Docker Compose, tests, backfill, freshness checks, a cron runner, and campaign-name history.
+
+## 2. Architecture
 
 ```text
-Ads JSON fixture -> Flask paginated API --\
-CRM daily CSV files -----------------------> raw.* -> staging.* -> mart.* -> dashboards / model / Pogee
-Store orders JSON ------------------------/
-                                            rejected_rows + pipeline_runs
+Synthetic ads JSON -> Flask paginated API --\
+Daily CRM CSV files -------------------------> raw.* -> staging.* -> mart.* -> dashboards / model / Pogee
+Store orders JSON --------------------------/
+                                              rejected_rows + pipeline_runs
 ```
 
-`raw` stores each ingested JSON object as received, with `run_id` and `loaded_at`. `staging` has normalized typed records. `mart` contains the required dimensions/facts, rejected records, source state and run log. The raw and final schemas are separate so that rejected inputs remain auditable.
+`raw` preserves each received record with `run_id` and `loaded_at`. `staging` holds typed and normalized records. `mart` contains the final dimensions, facts, campaign-name history, rejected rows, source state, and run log. Unmatched leads and orders remain in the marts with match flags or null foreign keys and are counted in `pipeline_runs.unmatched`.
 
-## Run with Docker Compose
+## 3. How to run it
 
-Requires Docker Desktop (or Docker Engine) with Docker Compose v2. Run every command below from this repository's root directory. The dataset, database, and credentials are fictional; Compose uses disposable local-only credentials (`meridian`/`meridian`) and does not connect to an external service.
+Requires Docker Desktop or Docker Engine with Docker Compose v2. Run commands from the repository root. All data is fictional. Compose uses disposable local-only credentials (`meridian` / `meridian`) and does not connect to an external service.
+
+### One-command run
 
 ```sh
 docker compose up --build pipeline
 ```
 
-This single command builds the images, starts PostgreSQL and the sample ads API, initializes the schema, and runs the ETL twice. On a fresh database, the first pass should report 451 ads, 302 CRM rows, and 181 store snapshots; the second should report zero new source rows. If you rerun it against the existing database, both passes should read zero new rows. The pipeline container exits successfully when both passes finish. PostgreSQL remains available as the `db` service. You can inspect the API at `http://localhost:5001/ads?page=1&page_size=100`.
+On a fresh database, this builds the images, starts PostgreSQL and the sample ads API, creates the schemas, and runs the ETL twice. The first pass should read 451 ads, 302 CRM rows, and 181 store snapshots; the second pass should read zero new rows. The pipeline container exits when both passes finish. PostgreSQL remains available as the `db` service.
 
-To run the complete suite, including the PostgreSQL idempotency test, while the Compose services are up:
+### Date-range backfill
 
-```sh
-docker compose run --rm -e TEST_DATABASE_URL=postgresql://meridian:meridian@db:5432/meridian pipeline python -m pytest -q
-```
-
-This integration test clears and reloads tables in the local Compose database. Use only the disposable assessment database for this command.
-
-Check that all sources had a raw load in the last 24 hours (nonzero exit and a per-source warning if any source is missing or stale):
-
-```sh
-docker compose run --rm pipeline python -m src.pipeline --check-freshness --max-age-hours 24
-```
-
-Backfill an inclusive date range. Ads are selected by ad date; CRM and store events use their normalized UTC event date. Backfills bypass source watermarks and do not advance them; stable keys prevent duplicate facts.
+Backfill dates are inclusive. Ads use ad date; CRM and store events use their normalized UTC event date. Backfills bypass source watermarks and do not advance them.
 
 ```sh
 docker compose run --rm pipeline python -m src.pipeline --backfill 2026-10-01 2026-10-15
 ```
 
-Campaign display-name changes are recorded as dated events in `mart.campaign_name_history`; `dim_campaign` keeps the latest name. CRM UTM matching accepts historical normalized names so a rebrand does not break older campaign tags.
+### Freshness check
 
-For a daily 06:00 local-time schedule, copy `schedule/meridian-pipeline.cron.example`, replace the placeholder paths, and install it with `crontab`. The entry calls `scripts/run_daily.sh`, which runs the ETL through Compose.
-
-Regenerate deterministic source fixtures (optional):
+This checks the latest raw load for each source. Missing or stale sources are reported as warnings and cause a nonzero exit status.
 
 ```sh
-python3 -m src.generate_data
+docker compose run --rm pipeline python -m src.pipeline --check-freshness --max-age-hours 24
 ```
 
-For local execution, start PostgreSQL and the API in separate terminals, set `DATABASE_URL` and `ADS_API_URL`, then run:
+### Daily schedule
+
+The repo includes `scripts/run_daily.sh` and `schedule/meridian-pipeline.cron.example`. Replace the placeholder repository path in the cron file, then install it with `crontab`. The example runs daily at 06:00 in the host's local timezone.
+
+### Local execution
+
+Use Python 3.10+ and a running PostgreSQL database. Start the ads API in another terminal after setting `DATABASE_URL` and `ADS_API_URL` for your local services.
 
 ```sh
 pip install -r requirements.txt
-python -m src.generate_data
-python -m src.ads_api
-python -m src.pipeline --init
-python -m src.pipeline
+python3 -m src.generate_data
+python3 -m src.ads_api
+python3 -m src.pipeline --init
+python3 -m src.pipeline
 ```
 
-Run the fast cleaning tests locally with `pytest -q`; the PostgreSQL test is skipped unless `TEST_DATABASE_URL` points to a disposable database.
+## 4. How to run the tests
 
-## Incrementality, deduplication and quality
+Fast unit and fixture tests:
 
-Ads extraction uses page size 100, retries transient 429/5xx responses with increasing delays, and sends the most recently loaded `updated_at` watermark. CRM CSVs are consumed in 500-row batches, and store JSON orders are streamed one object at a time with `ijson`; only the latest deduplicated order per key is retained for transformation. Orders use their timestamp as the source change timestamp. CRM only reads filenames not yet recorded in `mart.source_state`. Latest ad version per campaign/day and latest order snapshot per order win; CRM `lead_id` is unique. All facts use stable keys and upserts. A rerun with no new source records loads zero records and leaves fact totals unchanged.
+```sh
+pytest -q
+```
 
-Cleaning rules are centralized in `src/cleaning.py`: rupee/paise parsing uses `Decimal`, timestamps are normalized to UTC (naive timestamps are assumed IST), phone numbers are reduced to Indian 10-digit mobile numbers, campaign labels are whitespace/case normalized, and cancellation spellings are unified. Unmatched lead campaign tags remain in `fact_leads` with `campaign_id=NULL`; missing lead phones remain unlinked. Orders without a valid phone remain in `fact_orders` with a null customer and are counted as unmatched.
+The PostgreSQL integration test is skipped unless `TEST_DATABASE_URL` points to a disposable database. To run the complete suite in Compose, with the Compose services up:
 
-Validation rules include negative spend, negative impressions, negative clicks, clicks above impressions, invalid/missing email, malformed supplied lead phone, unknown order status, missing items, non-positive quantity, invalid monetary fields, and order total/item sum variance over ₹1. Failures are written to `mart.rejected_rows` with source payload, key, rule and reason. Missing or unnormalizable order phones are retained as unmatched, not discarded.
+```sh
+docker compose run --rm -e TEST_DATABASE_URL=postgresql://meridian:meridian@db:5432/meridian pipeline python -m pytest -q
+```
 
-Each run records counts by source and batch input/accepted monetary totals in `mart.pipeline_runs`, plus unmatched customer/campaign counts. Duplicate counts are explicit. A duplicate source version counts as removed; rejected distinct rows count as rejected. The arithmetic reconciles against each run's extracted rows.
+The integration test truncates and reloads tables in its test database. Use only the disposable assessment database. The verified Compose suite reports 9 passed; local unit/fixture tests report 8 passed and the database test skipped.
 
-## Queries
+## 5. Design decisions
 
-Campaign ROAS and CAC (delivered/otherwise non-cancelled, non-returned revenue):
+- **Money:** use Python `Decimal` and PostgreSQL `NUMERIC`. Rejected binary floating point because it can introduce rounding errors in rupee totals.
+- **Reruns:** use stable primary keys, deduplication, and upserts. Rejected blind inserts because repeated runs would duplicate facts and totals.
+- **Incremental loading:** use ads update timestamps, an order timestamp watermark, and a set of processed CRM filenames. Stream store JSON and read CRM CSVs in bounded batches rather than loading complete source files into memory.
+- **Bad rows:** write failed validations to `rejected_rows` with their original payload, rule, and reason. Rejected silent dropping because it hides data-quality issues.
+- **Attribution:** use the latest matched lead campaign for a phone at or before the order timestamp. The source has no order-to-lead key, so this explicit last-lead rule is more defensible than inventing a direct link.
+- **Campaign names:** normalize case and whitespace, and keep dated name-change events. Historical UTM names remain valid aliases after a rebrand.
+- **Order timestamps:** use `order_ts` as the incremental change timestamp because the supplied store schema has no separate `updated_at` field.
+
+## 6. Assumptions
+
+- Naive timestamps are IST; all timestamps are converted to UTC before comparisons.
+- Large integer money values at or above 100,000 represent paise and are converted to rupees.
+- An order is net revenue only if its status is neither cancelled nor returned.
+- CAC uses ad spend divided by distinct customers with positive net revenue; ROAS uses net revenue divided by ad spend.
+- A CRM lead with no valid phone can still be retained, but it cannot link to a customer. Orders without a valid phone are also retained as unmatched.
+- Campaign matching is normalized exact matching against current and historical campaign names. Ambiguous name collisions resolve by campaign ID until a managed crosswalk exists.
+
+## 7. Known limits and unfinished items
+
+- The fixtures contain 15 campaigns, 302 CRM rows, and 181 order snapshots. The brief's larger figures are suggestions; performance at 8,000 leads and 5,000 orders has not been benchmarked.
+- The order source has no true `updated_at`; a late update whose `order_ts` is older than the watermark could be missed.
+- Phone-based attribution can misattribute shared phone numbers or customers with multiple campaign touches.
+- The Flask ads endpoint and all records are synthetic; no production credentials or customer data are included.
+- The cron schedule is a checked-in example and runner, not an active schedule on the reviewer's machine. The reviewer must install the cron entry locally.
+- The five-minute video walkthrough is not included in the repository; it must be recorded separately if required for submission.
+
+## 8. What I would do next
+
+1. Ask the store source for a dedicated update timestamp and use it as the incremental cursor.
+2. Benchmark the suggested data volume and tune chunk sizes and database indexes.
+3. Replace phone-only attribution with a source-provided order-to-lead key or a governed attribution crosswalk.
+4. Install the cron entry in the deployment environment and monitor its run status and freshness warnings.
+5. Record the required five-minute video showing architecture, first run, idempotent rerun, one rejected row, control totals, and one improvement.
+
+## Sample control totals and queries
+
+The actual run totals and rejected-row summary are in [reports/README.md](reports/README.md). The checklist is in [docs/ASSESSMENT_CHECKLIST.md](docs/ASSESSMENT_CHECKLIST.md).
+
+Campaign summary query:
 
 ```sql
 WITH ad AS (SELECT campaign_id, SUM(spend) spend FROM mart.fact_ad_spend_daily GROUP BY campaign_id),
@@ -92,29 +134,3 @@ SELECT c.campaign_id, c.clean_name, COALESCE(ad.spend,0) spend, COALESCE(lead.le
 FROM mart.dim_campaign c LEFT JOIN ad USING(campaign_id)
 LEFT JOIN lead USING(campaign_id) LEFT JOIN ord USING(campaign_id);
 ```
-
-Orders link to customers by phone. Since the store does not provide an order-to-lead key, attribution uses the last known matched lead campaign for that phone at or before the order timestamp. Orders with no valid phone remain in the mart with `customer_id=NULL`; orders with no prior matched lead remain with `campaign_id=NULL`. Per-run unmatched customer and campaign counts are recorded in `pipeline_runs.unmatched`.
-
-Useful controls:
-
-```sql
-SELECT * FROM mart.pipeline_runs ORDER BY started_at DESC;
-SELECT source, rule_name, COUNT(*) FROM mart.rejected_rows GROUP BY source, rule_name ORDER BY source, rule_name;
-SELECT * FROM mart.fact_ad_spend_daily ORDER BY ad_date, campaign_id;
-```
-
-## Design decisions and limits
-
-- Source fixtures are deterministic and synthetic: 15 campaigns over 30 dates, 302 CRM rows, and 181 order snapshots. The brief's larger counts are suggestions; this fixture stays small enough for a quick reviewer run while including each listed data issue.
-- Money is `NUMERIC` in PostgreSQL and `Decimal` in Python.
-- Ads and order watermarks use source timestamps; the fixture treats `order_ts` as its update timestamp because no separate `updated_at` was specified. Production should require an explicit update timestamp and use a composite cursor for equal-time updates.
-- Incremental order input is a complete JSON snapshot; the code filters by timestamp. A production source should expose a paginated change API or partitioned daily export.
-- Campaign matching is normalized exact-name matching against current and historical campaign names. Ambiguous aliases still need a managed crosswalk.
-- Attribution is a documented phone-based last-lead rule; shared phone numbers or repeat campaigns can still produce imperfect attribution.
-- Ads and CRM fixtures retain compact assessment scale; performance at the suggested 8,000 leads/5,000 orders should be measured before production use.
-- Implemented bonuses: one-command Docker Compose, freshness check, date-range backfill, cron example, and campaign-name history.
-- What remains next: add a source-provided order `updated_at`, decide a production-grade campaign attribution model, and benchmark the suggested full data volume.
-
-## Sample deliverables
-
-The actual control totals and rejected-row summary from the verified run are in [reports/README.md](reports/README.md). Detailed requirements tracking is in [docs/ASSESSMENT_CHECKLIST.md](docs/ASSESSMENT_CHECKLIST.md).
