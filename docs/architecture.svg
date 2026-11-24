@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
+  <title id="title">Meridian Threads unified marketing pipeline</title>
+  <desc id="desc">Ads API, CRM CSV, and store JSON flow through ETL validation into raw, staging, and mart PostgreSQL layers. The mart serves dashboards, a lead model, and Pogee. Rejected rows and pipeline controls are retained.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#587284"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#17364a" flood-opacity=".08"/></filter>
+    <style>
+      text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#17364a}
+      .eyebrow{font-size:15px;font-weight:700;letter-spacing:2px;fill:#607b8a}
+      .title{font-size:38px;font-weight:750;letter-spacing:-.7px}
+      .sub{font-size:17px;fill:#607887}
+      .head{font-size:21px;font-weight:700}
+      .body{font-size:16px;fill:#526b7b}
+      .small{font-size:14px;fill:#607887}
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;fill:#35566a}
+    </style>
+  </defs>
+  <rect width="1600" height="1040" rx="28" fill="#f5f7f6"/>
+  <text x="72" y="60" class="eyebrow">MERIDIAN THREADS · DATA PLATFORM</text>
+  <text x="72" y="108" class="title">Unified marketing pipeline</text>
+  <text x="72" y="138" class="sub">Three messy source systems become validated data for reporting and AI.</text>
+  <text x="72" y="180" class="eyebrow">SOURCE SYSTEMS</text>
+  <g filter="url(#shadow)">
+    <rect x="72" y="198" width="456" height="132" rx="18" fill="#fff"/><rect x="72" y="198" width="8" height="132" rx="4" fill="#398a98"/>
+    <circle cx="108" cy="233" r="14" fill="#e0f0f1"/><text x="136" y="240" class="head">Ads platform API</text>
+    <text x="102" y="276" class="body">Paginated JSON · spend · impressions · clicks</text><text x="102" y="304" class="small">Retry transient 429 / 5xx errors</text>
+    <rect x="572" y="198" width="456" height="132" rx="18" fill="#fff"/><rect x="572" y="198" width="8" height="132" rx="4" fill="#c58b3d"/>
+    <circle cx="608" cy="233" r="14" fill="#fbefdc"/><text x="636" y="240" class="head">CRM daily exports</text>
+    <text x="602" y="276" class="body">CSV leads · phone · email · UTM campaign</text><text x="602" y="304" class="small">New files only · 500-row batches</text>
+    <rect x="1072" y="198" width="456" height="132" rx="18" fill="#fff"/><rect x="1072" y="198" width="8" height="132" rx="4" fill="#7866a3"/>
+    <circle cx="1108" cy="233" r="14" fill="#eee9f7"/><text x="1136" y="240" class="head">Store order export</text>
+    <text x="1102" y="276" class="body">Streamed JSON · orders · items · status</text><text x="1102" y="304" class="small">IST / UTC · rupees / paise · phone aliases</text>
+  </g>
+  <path d="M300 332v28M800 332v28M1300 332v28" stroke="#587284" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="72" y="368" width="1456" height="88" rx="18" fill="#173e52"/>
+  <text x="108" y="405" font-size="14" font-weight="700" letter-spacing="1.8" fill="#a9d5d7">ETL · EXTRACT · CLEAN · VALIDATE · LOAD</text>
+  <text x="108" y="434" font-size="17" fill="#fff">Decimal money · UTC timestamps · normalized phones and campaign names · latest-version deduplication</text>
+  <path d="M800 458v32" stroke="#587284" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="72" y="510" class="eyebrow">POSTGRESQL · THREE DATA LAYERS</text>
+  <g filter="url(#shadow)">
+    <rect x="72" y="528" width="430" height="258" rx="20" fill="#fff" stroke="#d8e3e5"/><rect x="72" y="528" width="430" height="9" rx="4" fill="#398a98"/>
+    <text x="106" y="579" font-size="23" font-weight="750">01 · raw</text><text x="106" y="614" class="body">Received records, kept for audit</text>
+    <text x="106" y="652" class="mono">raw.ads</text><text x="106" y="680" class="mono">raw.crm</text><text x="106" y="708" class="mono">raw.orders</text>
+    <rect x="106" y="738" width="214" height="28" rx="14" fill="#e5f2f3"/><text x="120" y="757" font-size="13" font-weight="700" fill="#31717c">payload + run_id + loaded_at</text>
+    <rect x="585" y="528" width="430" height="258" rx="20" fill="#fff" stroke="#d8e3e5"/><rect x="585" y="528" width="430" height="9" rx="4" fill="#c58b3d"/>
+    <text x="619" y="579" font-size="23" font-weight="750">02 · staging</text><text x="619" y="614" class="body">Typed, standardized, deduplicated</text>
+    <text x="619" y="652" class="mono">staging.ads</text><text x="619" y="680" class="mono">staging.leads</text><text x="619" y="708" class="mono">staging.orders</text>
+    <rect x="619" y="738" width="282" height="28" rx="14" fill="#fbefdc"/><text x="633" y="757" font-size="13" font-weight="700" fill="#966323">quality rules before publishing</text>
+    <rect x="1098" y="528" width="430" height="258" rx="20" fill="#fff" stroke="#d8e3e5"/><rect x="1098" y="528" width="430" height="9" rx="4" fill="#6c9872"/>
+    <text x="1132" y="579" font-size="23" font-weight="750">03 · mart</text><text x="1132" y="614" class="body">Trusted reporting and model tables</text>
+    <text x="1132" y="652" class="mono">dim_campaign · dim_customer</text><text x="1132" y="680" class="mono">fact_ad_spend_daily · fact_leads</text>
+    <text x="1132" y="708" class="mono">fact_orders · fact_order_items</text><text x="1132" y="750" class="small">name history · rejected_rows · pipeline_runs</text>
+  </g>
+  <path d="M504 655h72M1017 655h72" stroke="#587284" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M1313 788v32" stroke="#587284" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="250" y="830" width="1100" height="92" rx="20" fill="#e8eff1" stroke="#d8e2e4"/>
+  <text x="800" y="867" text-anchor="middle" class="eyebrow">CONSUMERS</text><text x="800" y="899" text-anchor="middle" class="head">Marketing dashboards · lead model · Pogee answers</text>
+  <rect x="72" y="954" width="1456" height="58" rx="16" fill="#fff8eb" stroke="#efdfc4"/>
+  <text x="102" y="990" font-size="13" font-weight="700" letter-spacing=".5" fill="#8d662e">OPERATIONS</text>
+  <text x="270" y="990" class="body">Incremental watermarks</text><circle cx="490" cy="984" r="3" fill="#c58b3d"/>
+  <text x="515" y="990" class="body">Date-range backfill</text><circle cx="705" cy="984" r="3" fill="#c58b3d"/>
+  <text x="730" y="990" class="body">Freshness check</text><circle cx="900" cy="984" r="3" fill="#c58b3d"/>
+  <text x="925" y="990" class="body">Daily cron</text><circle cx="1045" cy="984" r="3" fill="#c58b3d"/>
+  <text x="1070" y="990" class="body">Unmatched rows retained</text>
+</svg>

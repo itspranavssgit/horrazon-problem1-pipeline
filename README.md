@@ -10,12 +10,7 @@
 
 ## 2. Architecture
 
-```text
-Synthetic ads JSON -> Flask paginated API --\
-Daily CRM CSV files -------------------------> raw.* -> staging.* -> mart.* -> dashboards / model / Pogee
-Store orders JSON --------------------------/
-                                              rejected_rows + pipeline_runs
-```
+![Meridian Threads unified marketing pipeline architecture](docs/architecture.svg)
 
 `raw` preserves each received record with `run_id` and `loaded_at`. `staging` holds typed and normalized records. `mart` contains the final dimensions, facts, campaign-name history, rejected rows, source state, and run log. Unmatched leads and orders remain in the marts with match flags or null foreign keys and are counted in `pipeline_runs.unmatched`.
 
