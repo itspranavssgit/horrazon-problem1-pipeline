@@ -15,13 +15,21 @@ Store orders JSON ------------------------/
 
 ## Run with Docker Compose
 
-Requires Docker Desktop or another Docker Compose v2 installation.
+Requires Docker Desktop (or Docker Engine) with Docker Compose v2. Run every command below from this repository's root directory. The dataset, database, and credentials are fictional; Compose uses disposable local-only credentials (`meridian`/`meridian`) and does not connect to an external service.
 
 ```sh
 docker compose up --build pipeline
 ```
 
-The `pipeline` service exits after completing its run. PostgreSQL remains available as the `db` service and the API can be inspected at `http://localhost:5001/ads?page=1&page_size=100`. To start the dependencies without running the ETL, use `docker compose up -d db ads-api`.
+This single command builds the images, starts PostgreSQL and the sample ads API, initializes the schema, and runs the ETL twice. On a fresh database, the first pass should report 451 ads, 302 CRM rows, and 181 store snapshots; the second should report zero new source rows. If you rerun it against the existing database, both passes should read zero new rows. The pipeline container exits successfully when both passes finish. PostgreSQL remains available as the `db` service. You can inspect the API at `http://localhost:5001/ads?page=1&page_size=100`.
+
+To run the complete suite, including the PostgreSQL idempotency test, while the Compose services are up:
+
+```sh
+docker compose run --rm -e TEST_DATABASE_URL=postgresql://meridian:meridian@db:5432/meridian pipeline python -m pytest -q
+```
+
+This integration test clears and reloads tables in the local Compose database. Use only the disposable assessment database for this command.
 
 Regenerate deterministic source fixtures (optional):
 
@@ -39,9 +47,7 @@ python -m src.pipeline --init
 python -m src.pipeline
 ```
 
-Run unit tests with `pytest -q`. The PostgreSQL integration idempotency test runs when `TEST_DATABASE_URL` is set. Example: `TEST_DATABASE_URL=postgresql://meridian:meridian@localhost:5432/meridian pytest -q`.
-
-To run the same integration test in the Compose environment, use `docker compose run --rm -e TEST_DATABASE_URL=postgresql://meridian:meridian@db:5432/meridian pipeline python -m pytest -q`.
+Run the fast cleaning tests locally with `pytest -q`; the PostgreSQL test is skipped unless `TEST_DATABASE_URL` points to a disposable database.
 
 ## Incrementality, deduplication and quality
 
@@ -83,14 +89,16 @@ SELECT * FROM mart.fact_ad_spend_daily ORDER BY ad_date, campaign_id;
 
 ## Design decisions and limits
 
-- Source fixtures are deterministic and synthetic; they are much smaller than the suggested 8,000 leads and 5,000 orders to keep a local demo fast.
+- Source fixtures are deterministic and synthetic: 15 campaigns over 30 dates, 302 CRM rows, and 181 order snapshots. The brief's larger counts are suggestions; this fixture stays small enough for a quick reviewer run while including each listed data issue.
 - Money is `NUMERIC` in PostgreSQL and `Decimal` in Python.
 - Ads and order watermarks use source timestamps; the fixture treats `order_ts` as its update timestamp because no separate `updated_at` was specified. Production should require an explicit update timestamp and use a composite cursor for equal-time updates.
 - Incremental order input is a complete JSON snapshot; the code filters by timestamp. A production source should expose a paginated change API or partitioned daily export.
 - Campaign matching is normalized exact-name matching. Name aliases and campaign history need a managed crosswalk for ambiguous names.
 - Attribution is a documented phone-based last-lead rule; shared phone numbers or repeat campaigns can still produce imperfect attribution.
-- The SQL unit suite covers parsing and cleaning; the repeat-run assertion is an opt-in PostgreSQL integration test.
+- Ads and CRM fixtures retain compact assessment scale; performance at the suggested 8,000 leads/5,000 orders should be measured before production use.
+- The optional backfill command, scheduling/Airflow, and campaign-name history are not implemented. The supplied brief's core is implemented; its video is not part of the pasted deliverables and is not included.
+- What remains next: add a source-provided order `updated_at`, decide a production-grade campaign crosswalk/attribution model, and benchmark the suggested full data volume.
 
 ## Sample deliverables
 
-Run output is printed as JSON and persisted in `mart.pipeline_runs`; rejected-row summaries are queryable as shown above. Fixture counts and the environment limitation for generating database-backed totals are recorded in `reports/README.md`. `docs/ASSESSMENT_CHECKLIST.md` tracks the brief's requirements. A presentation/video recording is not included in the code artifact.
+The actual control totals and rejected-row summary from the verified run are in [reports/README.md](reports/README.md). Detailed requirements tracking is in [docs/ASSESSMENT_CHECKLIST.md](docs/ASSESSMENT_CHECKLIST.md).
