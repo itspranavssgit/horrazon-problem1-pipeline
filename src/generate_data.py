@@ -21,7 +21,8 @@ def generate(seed=731, days=30):
         day = start + timedelta(days=d)
         for n, (cid, name, platform) in enumerate(CAMPAIGNS):
             updated = datetime.combine(day, datetime.min.time(), timezone.utc) + timedelta(hours=23)
-            row = dict(campaign_id=cid, campaign_name=name.upper()+" " if d % 4 == 0 else name,
+            display_name=(name+" Rebranded") if cid=="cmp001" and d>=15 else (name.upper()+" " if d%4==0 else name)
+            row = dict(campaign_id=cid, campaign_name=display_name,
                        platform=platform, date=day.strftime("%d/%m/%Y") if d % 2 else day.isoformat(),
                        spend=f"₹{rng.randint(500, 5000):,}.50" if (d+n)%31 == 0 else str(rng.randint(500, 5000)),
                        impressions=rng.randint(1000, 9000), clicks=rng.randint(30, 700),

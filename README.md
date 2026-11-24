@@ -37,6 +37,16 @@ Check that all sources had a raw load in the last 24 hours (nonzero exit and a p
 docker compose run --rm pipeline python -m src.pipeline --check-freshness --max-age-hours 24
 ```
 
+Backfill an inclusive date range. Ads are selected by ad date; CRM and store events use their normalized UTC event date. Backfills bypass source watermarks and do not advance them; stable keys prevent duplicate facts.
+
+```sh
+docker compose run --rm pipeline python -m src.pipeline --backfill 2026-10-01 2026-10-15
+```
+
+Campaign display-name changes are recorded as dated events in `mart.campaign_name_history`; `dim_campaign` keeps the latest name. CRM UTM matching accepts historical normalized names so a rebrand does not break older campaign tags.
+
+For a daily 06:00 local-time schedule, copy `schedule/meridian-pipeline.cron.example`, replace the placeholder paths, and install it with `crontab`. The entry calls `scripts/run_daily.sh`, which runs the ETL through Compose.
+
 Regenerate deterministic source fixtures (optional):
 
 ```sh
@@ -99,11 +109,11 @@ SELECT * FROM mart.fact_ad_spend_daily ORDER BY ad_date, campaign_id;
 - Money is `NUMERIC` in PostgreSQL and `Decimal` in Python.
 - Ads and order watermarks use source timestamps; the fixture treats `order_ts` as its update timestamp because no separate `updated_at` was specified. Production should require an explicit update timestamp and use a composite cursor for equal-time updates.
 - Incremental order input is a complete JSON snapshot; the code filters by timestamp. A production source should expose a paginated change API or partitioned daily export.
-- Campaign matching is normalized exact-name matching. Name aliases and campaign history need a managed crosswalk for ambiguous names.
+- Campaign matching is normalized exact-name matching against current and historical campaign names. Ambiguous aliases still need a managed crosswalk.
 - Attribution is a documented phone-based last-lead rule; shared phone numbers or repeat campaigns can still produce imperfect attribution.
 - Ads and CRM fixtures retain compact assessment scale; performance at the suggested 8,000 leads/5,000 orders should be measured before production use.
-- Optional date-range backfill, scheduling/Airflow, and campaign-name history are not implemented. The freshness-check bonus is implemented. The supplied brief's core is implemented; its video is not part of the pasted deliverables and is not included.
-- What remains next: add a source-provided order `updated_at`, decide a production-grade campaign crosswalk/attribution model, and benchmark the suggested full data volume.
+- Implemented bonuses: one-command Docker Compose, freshness check, date-range backfill, cron example, and campaign-name history.
+- What remains next: add a source-provided order `updated_at`, decide a production-grade campaign attribution model, and benchmark the suggested full data volume.
 
 ## Sample deliverables
 

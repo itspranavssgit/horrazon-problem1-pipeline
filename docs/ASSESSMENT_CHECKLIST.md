@@ -32,4 +32,6 @@ Track each item as not started, in progress, or complete. Do not mark work compl
 - [ ] Record a video of at least 5 minutes: architecture, live run, rerun with unchanged counts, rejected row/control totals, and one improvement.
 - [x] One-command Docker Compose run.
 - [x] Freshness check with configurable age threshold; tested against PostgreSQL.
-- [ ] Optional remaining bonuses: date-range backfill, schedule/Airflow, campaign-name history.
+- [x] Date-range backfill; source watermarks remain unchanged.
+- [x] Cron schedule example and runner script.
+- [x] Campaign-name history with historical UTM matching.

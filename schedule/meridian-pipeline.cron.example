@@ -1,0 +1,3 @@
+# Run the Meridian marketing ETL every day at 06:00 in the host's local timezone.
+# Replace /absolute/path/to/horrazon-problem1-pipeline with the cloned repository path.
+0 6 * * * /bin/sh /absolute/path/to/horrazon-problem1-pipeline/scripts/run_daily.sh >> /absolute/path/to/horrazon-problem1-pipeline/reports/cron.log 2>&1

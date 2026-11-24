@@ -14,7 +14,13 @@ CREATE TABLE IF NOT EXISTS raw.orders (id BIGSERIAL PRIMARY KEY, run_id UUID, lo
 CREATE TABLE IF NOT EXISTS staging.ads (campaign_id TEXT, platform TEXT, date DATE, spend NUMERIC(14,2), impressions BIGINT, clicks BIGINT, updated_at TIMESTAMPTZ, campaign_name TEXT, run_id UUID, PRIMARY KEY(campaign_id,date));
 CREATE TABLE IF NOT EXISTS staging.leads (lead_id TEXT PRIMARY KEY, name TEXT, phone TEXT, email TEXT, utm_campaign TEXT, created_at TIMESTAMPTZ, source_file TEXT, run_id UUID);
 CREATE TABLE IF NOT EXISTS staging.orders (order_id TEXT PRIMARY KEY, phone TEXT, order_ts TIMESTAMPTZ, status TEXT, payment_mode TEXT, total_amount NUMERIC(14,2), items JSONB, run_id UUID);
-CREATE TABLE IF NOT EXISTS mart.dim_campaign (campaign_id TEXT PRIMARY KEY, platform TEXT NOT NULL, clean_name TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS mart.dim_campaign (campaign_id TEXT PRIMARY KEY, platform TEXT NOT NULL, clean_name TEXT NOT NULL, name_updated_at TIMESTAMPTZ);
+ALTER TABLE mart.dim_campaign ADD COLUMN IF NOT EXISTS name_updated_at TIMESTAMPTZ;
+CREATE TABLE IF NOT EXISTS mart.campaign_name_history (
+ campaign_id TEXT NOT NULL REFERENCES mart.dim_campaign, source_updated_at TIMESTAMPTZ NOT NULL,
+ platform TEXT NOT NULL, clean_name TEXT NOT NULL, run_id UUID NOT NULL,
+ PRIMARY KEY(campaign_id,source_updated_at)
+);
 CREATE TABLE IF NOT EXISTS mart.fact_ad_spend_daily (campaign_id TEXT REFERENCES mart.dim_campaign, ad_date DATE, spend NUMERIC(14,2), impressions BIGINT, clicks BIGINT, PRIMARY KEY(campaign_id,ad_date));
 CREATE TABLE IF NOT EXISTS mart.dim_customer (customer_id BIGSERIAL PRIMARY KEY, phone TEXT UNIQUE NOT NULL);
 CREATE TABLE IF NOT EXISTS mart.fact_leads (lead_id TEXT PRIMARY KEY, customer_id BIGINT REFERENCES mart.dim_customer, campaign_id TEXT REFERENCES mart.dim_campaign, created_at TIMESTAMPTZ NOT NULL, name TEXT, email TEXT, campaign_matched BOOLEAN NOT NULL);

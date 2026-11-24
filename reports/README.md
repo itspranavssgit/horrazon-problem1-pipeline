@@ -52,3 +52,7 @@ Tests: `pytest -q` in the local environment reports **8 passed and 1 skipped** (
 The raw store fixture has both cancellation variants (`CANCELED`: 4 rows; `CANCELLED`: 3 rows), and the CRM timestamp fixture contains both `YYYY-MM-DD` and `DD-MM-YYYY` formats. Both are asserted by the fixture test.
 
 The freshness bonus was run against the test database with a 24-hour threshold; ads, CRM, and store were all reported fresh.
+
+The date-range backfill CLI was run for `2026-10-01` through `2026-10-15`: it read 226 ads, 152 CRM rows, and 91 store snapshots. The final mart counts and spend/net-revenue totals remained unchanged, and the ads/order watermarks plus CRM file state were unchanged. The campaign history check recorded the `cmp001` rename from `festive finds 01` to `festive finds 01 rebranded`; a CRM lead using the old UTM name still matched `cmp001`.
+
+The scheduled-run script `sh scripts/run_daily.sh` was executed against the Compose services and exited successfully with zero new source rows, as expected for an already-loaded fixture.

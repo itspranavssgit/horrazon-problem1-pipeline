@@ -46,7 +46,14 @@ def batches(iterator, size=500):
     while batch := list(islice(iterator, size)):
         yield batch
 
-def run_pipeline():
+def ad_day(value):
+    if len(value)==10 and value[4:5]=="-": return date.fromisoformat(value)
+    return datetime.strptime(value,"%d/%m/%Y").date()
+
+def run_pipeline(backfill_start=None, backfill_end=None):
+    backfill=backfill_start is not None or backfill_end is not None
+    if backfill and (backfill_start is None or backfill_end is None or backfill_start>backfill_end):
+        raise ValueError("backfill requires a valid inclusive start and end date")
     run=uuid.uuid4(); started=time.time()
     with psycopg.connect(DB) as conn:
       with conn.cursor() as cur:
@@ -54,21 +61,31 @@ def run_pipeline():
         state={r[0]:r[1:] for r in cur.fetchall()}
         cur.execute("INSERT INTO mart.pipeline_runs(run_id,started_at,status) VALUES(%s,now(),'running')",(run,))
         try:
-          ads=extract_ads(state.get("ads",(None,[]))[0].isoformat() if state.get("ads",(None,))[0] else None)
+          ads=extract_ads(None if backfill else (state.get("ads",(None,[]))[0].isoformat() if state.get("ads",(None,))[0] else None))
+          if backfill:
+            ads=[row for row in ads if backfill_start<=ad_day(row["date"])<=backfill_end]
           files=sorted((ROOT/"sources"/"crm").glob("leads_*.csv")); done=set(state.get("crm",(None,[]))[1] or [])
-          new_files=[f for f in files if f.name not in done]
+          new_files=files if backfill else [f for f in files if f.name not in done]
           lastlead={}; crm_rows_read=0
           for f in new_files:
             with f.open(encoding="utf-8-sig",newline="") as stream:
               reader=csv.DictReader(stream)
               for batch in batches(reader):
+                if backfill:
+                  selected=[]
+                  for row in batch:
+                    try: event_day=parse_timestamp(row["created_at"]).date()
+                    except Exception: selected.append(row); continue
+                    if backfill_start<=event_day<=backfill_end: selected.append(row)
+                  batch=selected
+                  if not batch: continue
                 for row in batch:
                   r=dict(row); lastlead[r["lead_id"]]=(r,f.name); crm_rows_read+=1
                 cur.executemany("INSERT INTO raw.crm(run_id,source_file,payload) VALUES(%s,%s,%s)",
                                 [(run,f.name,Jsonb(dict(row))) for row in batch])
           storefile=ROOT/"sources"/"store"/"orders.json"
           ordermap={}; order_rows_read=0; order_input_total=Decimal("0")
-          watermark=state.get("orders",(None,))[0]
+          watermark=None if backfill else state.get("orders",(None,))[0]
           # ijson streams one order object at a time; retain only the latest snapshot per key.
           if storefile.exists():
             with storefile.open("rb") as stream:
@@ -76,6 +93,7 @@ def run_pipeline():
                 try: stamp=parse_timestamp(order["order_ts"])
                 except Exception: stamp=None
                 if watermark and stamp and stamp<=watermark: continue
+                if backfill and stamp and not (backfill_start<=stamp.date()<=backfill_end): continue
                 order_rows_read+=1; order_input_total+=money_total([order.get("total_amount")])
                 cur.execute("INSERT INTO raw.orders(run_id,payload) VALUES(%s,%s)",(run,Jsonb(order)))
                 key=order["order_id"]
@@ -86,7 +104,7 @@ def run_pipeline():
           # Choose newest version per campaign and date.
           chosen={}
           for r in ads:
-            key=(r["campaign_id"],date.fromisoformat(r["date"]) if "-" in r["date"] and len(r["date"])==10 and r["date"][4]=="-" else __import__("datetime").datetime.strptime(r["date"],"%d/%m/%Y").date())
+            key=(r["campaign_id"],ad_day(r["date"]))
             if key not in chosen or r["updated_at"]>chosen[key]["updated_at"]: chosen[key]=r
           ad_rejected=0; loaded_ads=0; ads_accepted=Decimal("0")
           for (cid,day),r in chosen.items():
@@ -98,7 +116,10 @@ def run_pipeline():
               if clicks>impressions: raise ValueError("clicks exceed impressions")
               ts=parse_timestamp(r["updated_at"]); clean=campaign_name(r["campaign_name"])
               cur.execute("INSERT INTO staging.ads VALUES(%s,%s,%s,%s,%s,%s,%s,%s,%s) ON CONFLICT(campaign_id,date) DO UPDATE SET spend=excluded.spend,impressions=excluded.impressions,clicks=excluded.clicks,updated_at=excluded.updated_at,campaign_name=excluded.campaign_name,run_id=excluded.run_id WHERE excluded.updated_at>=staging.ads.updated_at",(cid,r["platform"],day,spend,impressions,clicks,ts,clean,run))
-              cur.execute("INSERT INTO mart.dim_campaign VALUES(%s,%s,%s) ON CONFLICT(campaign_id) DO UPDATE SET platform=excluded.platform,clean_name=excluded.clean_name",(cid,r["platform"],clean))
+              cur.execute("INSERT INTO mart.dim_campaign(campaign_id,platform,clean_name,name_updated_at) VALUES(%s,%s,%s,%s) ON CONFLICT(campaign_id) DO UPDATE SET platform=excluded.platform,clean_name=excluded.clean_name,name_updated_at=excluded.name_updated_at WHERE mart.dim_campaign.name_updated_at IS NULL OR excluded.name_updated_at>=mart.dim_campaign.name_updated_at",(cid,r["platform"],clean,ts))
+              cur.execute("SELECT clean_name FROM mart.campaign_name_history WHERE campaign_id=%s AND source_updated_at<%s ORDER BY source_updated_at DESC LIMIT 1",(cid,ts)); prior=cur.fetchone()
+              if prior is None or prior[0]!=clean:
+                cur.execute("INSERT INTO mart.campaign_name_history(campaign_id,source_updated_at,platform,clean_name,run_id) VALUES(%s,%s,%s,%s,%s) ON CONFLICT(campaign_id,source_updated_at) DO UPDATE SET platform=excluded.platform,clean_name=excluded.clean_name,run_id=excluded.run_id",(cid,ts,r["platform"],clean,run))
               cur.execute("INSERT INTO mart.fact_ad_spend_daily VALUES(%s,%s,%s,%s,%s) ON CONFLICT(campaign_id,ad_date) DO UPDATE SET spend=excluded.spend,impressions=excluded.impressions,clicks=excluded.clicks",(cid,day,spend,impressions,clicks)); loaded_ads+=1
               ads_accepted+=spend
             except Exception as e: reject(cur,run,"ads",cid,"ads_validity",str(e),r); ad_rejected+=1
@@ -110,7 +131,7 @@ def run_pipeline():
               ph=phone(r.get("phone")); em=(r.get("email") or "").strip().lower(); created=parse_timestamp(r["created_at"])
               if r.get("phone") and ph is None: raise ValueError("phone_invalid")
               if not email_valid(em): raise ValueError("email_invalid")
-              camp=campaign_name(r.get("utm_campaign")); cur.execute("SELECT campaign_id FROM mart.dim_campaign WHERE clean_name=%s ORDER BY campaign_id LIMIT 1",(camp,)); found=cur.fetchone(); cid=found[0] if found else None
+              camp=campaign_name(r.get("utm_campaign")); cur.execute("SELECT campaign_id FROM (SELECT campaign_id FROM mart.dim_campaign WHERE clean_name=%s UNION SELECT campaign_id FROM mart.campaign_name_history WHERE clean_name=%s) matched ORDER BY campaign_id LIMIT 1",(camp,camp)); found=cur.fetchone(); cid=found[0] if found else None
               if not ph: unmatched["crm"]["customer"]+=1
               if cid is None: unmatched["crm"]["campaign"]+=1
               customer=None
@@ -124,6 +145,10 @@ def run_pipeline():
           for oid,r in ordermap.items():
             try:
               ts=parse_timestamp(r["order_ts"]); st=status(r["status"]); ph=phone(r.get("customer_phone",r.get("phone_number")))
+              cur.execute("SELECT order_ts FROM mart.fact_orders WHERE order_id=%s",(oid,)); prior_order=cur.fetchone()
+              if prior_order and prior_order[0]>ts:
+                dup_orders+=1
+                continue
               if st not in ALLOWED_STATUSES: raise ValueError("status_not_allowed")
               if not r.get("items"): raise ValueError("items_missing")
               items=[]; item_total=Decimal("0")
@@ -149,8 +174,9 @@ def run_pipeline():
           # State advances monotonically only after a successful transactional load.
           max_ad=max((parse_timestamp(r["updated_at"]) for r in ads),default=state.get("ads",(None,))[0])
           max_order=max((parse_timestamp(r["order_ts"]) for r in ordermap.values()),default=state.get("orders",(None,))[0])
-          for source,wm,loaded in (("ads",max_ad,None),("crm",None,sorted(done|{f.name for f in new_files})),("orders",max_order,None)):
-            cur.execute("INSERT INTO mart.source_state(source,watermark,loaded_files) VALUES(%s,%s,%s) ON CONFLICT(source) DO UPDATE SET watermark=COALESCE(excluded.watermark,mart.source_state.watermark),loaded_files=excluded.loaded_files",(source,wm,loaded or []))
+          if not backfill:
+            for source,wm,loaded in (("ads",max_ad,None),("crm",None,sorted(done|{f.name for f in new_files})),("orders",max_order,None)):
+              cur.execute("INSERT INTO mart.source_state(source,watermark,loaded_files) VALUES(%s,%s,%s) ON CONFLICT(source) DO UPDATE SET watermark=COALESCE(excluded.watermark,mart.source_state.watermark),loaded_files=excluded.loaded_files",(source,wm,loaded or []))
           rows_read={"ads":len(ads),"crm":crm_rows_read,"store":order_rows_read}
           loaded={"ads":loaded_ads,"crm":loaded_leads,"store":loaded_orders}
           rejected={"ads":ad_rejected,"crm":lead_rejected,"store":order_rejected}
@@ -189,12 +215,14 @@ def main():
     parser=argparse.ArgumentParser(); parser.add_argument("--init",action="store_true",help="create schemas and tables")
     parser.add_argument("--check-freshness",action="store_true",help="warn if a source has not loaded recently")
     parser.add_argument("--max-age-hours",type=int,default=24,help="freshness threshold (default: 24 hours)")
+    parser.add_argument("--backfill",nargs=2,type=date.fromisoformat,metavar=("START","END"),help="reload an inclusive ISO date range (YYYY-MM-DD)")
     args=parser.parse_args()
+    if args.backfill and args.backfill[0]>args.backfill[1]: parser.error("backfill START must not be after END")
     if args.max_age_hours < 1: parser.error("--max-age-hours must be at least 1")
     if args.check_freshness:
       if not check_freshness(args.max_age_hours): raise SystemExit(1)
       return
     if args.init:
       with psycopg.connect(DB) as conn: conn.execute((ROOT/"sql"/"schema.sql").read_text())
-    run_pipeline()
+    run_pipeline(*(args.backfill or (None,None)))
 if __name__=="__main__": main()
