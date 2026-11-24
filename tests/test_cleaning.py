@@ -2,7 +2,7 @@ from datetime import timezone
 from decimal import Decimal
 import csv, json
 from pathlib import Path
-from src.cleaning import campaign_name, latest, money, parse_timestamp, phone
+from src.cleaning import campaign_name, is_fresh, latest, money, parse_timestamp, phone
 
 def test_phone_formats():
     assert phone("+91 98765 43210") == "9876543210"
@@ -15,6 +15,13 @@ def test_paise_and_rupee_conversion():
 
 def test_timestamp_normalizes_to_utc():
     assert parse_timestamp("2026-10-01 12:00:00").tzinfo == timezone.utc
+
+def test_freshness_marks_recent_stale_and_missing_sources():
+    from datetime import datetime, timedelta
+    now=datetime(2026,11,24,12,tzinfo=timezone.utc)
+    assert is_fresh(now-timedelta(hours=2),now,24)
+    assert not is_fresh(now-timedelta(hours=25),now,24)
+    assert not is_fresh(None,now,24)
 
 def test_campaign_normalization():
     assert campaign_name(" SUMMER EDIT  ") == "summer edit"

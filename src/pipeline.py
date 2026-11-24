@@ -2,14 +2,14 @@
 from __future__ import annotations
 import argparse, csv, json, os, time, uuid
 from itertools import islice
-from datetime import date
+from datetime import date, datetime, timezone
 from decimal import Decimal
 from pathlib import Path
 import requests
 import ijson
 import psycopg
 from psycopg.types.json import Jsonb
-from .cleaning import ALLOWED_STATUSES, campaign_name, email_valid, latest, money, parse_timestamp, phone, status
+from .cleaning import ALLOWED_STATUSES, campaign_name, email_valid, is_fresh, latest, money, parse_timestamp, phone, status
 
 ROOT=Path(__file__).resolve().parents[1]
 DB=os.getenv("DATABASE_URL","postgresql://meridian:meridian@localhost:5432/meridian")
@@ -169,8 +169,31 @@ def run_pipeline():
           cur.execute("UPDATE mart.pipeline_runs SET ended_at=now(),status='failed',error=%s WHERE run_id=%s",(str(exc),run)); raise
     return str(run)
 
+def check_freshness(max_age_hours=24):
+    now=datetime.now(timezone.utc)
+    table_by_source={"ads":"raw.ads","crm":"raw.crm","store":"raw.orders"}
+    results=[]
+    with psycopg.connect(DB) as conn:
+      with conn.cursor() as cur:
+        for source,table in table_by_source.items():
+          cur.execute(f"SELECT max(loaded_at) FROM {table}")
+          last_loaded=cur.fetchone()[0]
+          fresh=is_fresh(last_loaded,now,max_age_hours)
+          results.append({"source":source,"last_loaded_at":last_loaded.isoformat() if last_loaded else None,
+                          "status":"fresh" if fresh else "stale","warning":None if fresh else
+                          ("no rows have been loaded" if last_loaded is None else f"last load exceeds {max_age_hours} hours")})
+    print(json.dumps({"checked_at":now.isoformat(),"max_age_hours":max_age_hours,"sources":results},indent=2))
+    return all(item["status"]=="fresh" for item in results)
+
 def main():
-    parser=argparse.ArgumentParser(); parser.add_argument("--init",action="store_true",help="create schemas and tables"); args=parser.parse_args()
+    parser=argparse.ArgumentParser(); parser.add_argument("--init",action="store_true",help="create schemas and tables")
+    parser.add_argument("--check-freshness",action="store_true",help="warn if a source has not loaded recently")
+    parser.add_argument("--max-age-hours",type=int,default=24,help="freshness threshold (default: 24 hours)")
+    args=parser.parse_args()
+    if args.max_age_hours < 1: parser.error("--max-age-hours must be at least 1")
+    if args.check_freshness:
+      if not check_freshness(args.max_age_hours): raise SystemExit(1)
+      return
     if args.init:
       with psycopg.connect(DB) as conn: conn.execute((ROOT/"sql"/"schema.sql").read_text())
     run_pipeline()

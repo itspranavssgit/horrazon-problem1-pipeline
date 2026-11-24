@@ -30,4 +30,6 @@ Track each item as not started, in progress, or complete. Do not mark work compl
 - [x] Produce a control-totals report and rejected-row summary from an actual run.
 - [x] Write README overview, architecture diagram, layer descriptions, exact run/test commands, decisions, assumptions, known limits, and next steps.
 - [ ] Record a video of at least 5 minutes: architecture, live run, rerun with unchanged counts, rejected row/control totals, and one improvement.
-- [ ] Optional bonus only after the core works: date-range backfill, Docker Compose, schedule, freshness warning, or campaign-name history.
+- [x] One-command Docker Compose run.
+- [x] Freshness check with configurable age threshold; tested against PostgreSQL.
+- [ ] Optional remaining bonuses: date-range backfill, schedule/Airflow, campaign-name history.

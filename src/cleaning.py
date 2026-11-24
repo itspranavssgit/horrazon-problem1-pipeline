@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from zoneinfo import ZoneInfo
 
@@ -59,6 +59,17 @@ def parse_timestamp(value) -> datetime:
 
 def email_valid(value) -> bool:
     return bool(value and re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@]+", str(value).strip()))
+
+
+def is_fresh(last_loaded, now, max_age_hours: int) -> bool:
+    """Return False for missing or stale source loads; timestamps must be aware."""
+    if last_loaded is None:
+        return False
+    if last_loaded.tzinfo is None:
+        last_loaded = last_loaded.replace(tzinfo=timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    return now - last_loaded <= timedelta(hours=max_age_hours)
 
 
 def status(value) -> str:

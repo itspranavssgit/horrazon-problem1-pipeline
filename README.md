@@ -31,6 +31,12 @@ docker compose run --rm -e TEST_DATABASE_URL=postgresql://meridian:meridian@db:5
 
 This integration test clears and reloads tables in the local Compose database. Use only the disposable assessment database for this command.
 
+Check that all sources had a raw load in the last 24 hours (nonzero exit and a per-source warning if any source is missing or stale):
+
+```sh
+docker compose run --rm pipeline python -m src.pipeline --check-freshness --max-age-hours 24
+```
+
 Regenerate deterministic source fixtures (optional):
 
 ```sh
@@ -96,7 +102,7 @@ SELECT * FROM mart.fact_ad_spend_daily ORDER BY ad_date, campaign_id;
 - Campaign matching is normalized exact-name matching. Name aliases and campaign history need a managed crosswalk for ambiguous names.
 - Attribution is a documented phone-based last-lead rule; shared phone numbers or repeat campaigns can still produce imperfect attribution.
 - Ads and CRM fixtures retain compact assessment scale; performance at the suggested 8,000 leads/5,000 orders should be measured before production use.
-- The optional backfill command, scheduling/Airflow, and campaign-name history are not implemented. The supplied brief's core is implemented; its video is not part of the pasted deliverables and is not included.
+- Optional date-range backfill, scheduling/Airflow, and campaign-name history are not implemented. The freshness-check bonus is implemented. The supplied brief's core is implemented; its video is not part of the pasted deliverables and is not included.
 - What remains next: add a source-provided order `updated_at`, decide a production-grade campaign crosswalk/attribution model, and benchmark the suggested full data volume.
 
 ## Sample deliverables
