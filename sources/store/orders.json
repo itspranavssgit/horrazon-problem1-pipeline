@@ -693,7 +693,7 @@
     "order_id": "ord00046",
     "customer_phone": "+91 9928305943",
     "order_ts": "2026-10-17T05:30:00+05:30",
-    "status": "CANCELED",
+    "status": "CANCELLED",
     "payment_mode": "CARD",
     "total_amount": 3897,
     "items": [
@@ -1383,7 +1383,7 @@
     "order_id": "ord00092",
     "customer_phone": "+91 9076126860",
     "order_ts": "2026-10-03T05:30:00+05:30",
-    "status": "CANCELED",
+    "status": "CANCELLED",
     "payment_mode": "COD",
     "total_amount": 1497,
     "items": [
@@ -2073,7 +2073,7 @@
     "order_id": "ord00138",
     "customer_phone": "+91 8983729487",
     "order_ts": "2026-10-19T05:30:00+05:30",
-    "status": "CANCELED",
+    "status": "CANCELLED",
     "payment_mode": "UPI",
     "total_amount": 2598,
     "items": [

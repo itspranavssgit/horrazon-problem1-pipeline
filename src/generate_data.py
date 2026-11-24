@@ -42,8 +42,9 @@ def generate(seed=731, days=30):
         if i % 13 == 0: rawphone = ""  # missing phone
         email = f"lead{i}@example.com" if i % 17 else "INVALID EMAIL"
         campaign = name if i % 9 else "Unknown Campaign"
-        leads.append([f"lead{i:04}", names[i % len(names)], rawphone, email, campaign,
-                      (datetime(2026,10,1)+timedelta(days=i%days)).strftime("%Y-%m-%d %H:%M:%S")])
+        created=datetime(2026,10,1)+timedelta(days=i%days)
+        created_text=created.strftime("%d-%m-%Y %H:%M:%S") if i%2 else created.strftime("%Y-%m-%d %H:%M:%S")
+        leads.append([f"lead{i:04}", names[i % len(names)], rawphone, email, campaign, created_text])
     # Duplicate ID in a second daily file.
     leads.append(leads[0].copy())
     crm_written=0
@@ -63,8 +64,9 @@ def generate(seed=731, days=30):
         if i % 29 == 0: total = 129900
         base_ts = datetime(2026,10,1,tzinfo=timezone.utc)+timedelta(days=i%days)
         if i % 2 == 0: base_ts = base_ts.astimezone(__import__("zoneinfo").ZoneInfo("Asia/Kolkata"))
+        order_status=("CANCELED" if (i//23)%2 else "CANCELLED") if i%23==0 else ("RETURNED" if i%31==0 else "DELIVERED")
         record = {"order_id":f"ord{i:05}", "customer_phone":ph, "order_ts":base_ts.isoformat(),
-                  "status":"CANCELED" if i%23==0 else ("RETURNED" if i%31==0 else "DELIVERED"),
+                  "status":order_status,
                   "payment_mode":["UPI","CARD","COD"][i%3], "total_amount":total,
                   "items":[{"sku":f"SKU-{i%20:02}","qty":str(qty),"unit_price":unit}]}
         if i%11==0: record["phone_number"] = record.pop("customer_phone")

@@ -47,4 +47,6 @@ Rejected-row summary:
 
 Unmatched records were retained and counted: CRM had 22 without a customer match and 32 without a campaign match; store orders had 41 without a prior matched lead campaign and 0 without a customer match.
 
-Tests: `pytest -q` in the local environment reports 6 passed and 1 skipped (the PostgreSQL test needs a database); running the suite in the Compose container reports **7 passed**, including the two-run PostgreSQL idempotency test.
+Tests: `pytest -q` in the local environment reports **7 passed and 1 skipped** (the PostgreSQL test needs a database); running the suite in the Compose container reports **8 passed**, including the two-run PostgreSQL idempotency test.
+
+The raw store fixture has both cancellation variants (`CANCELED`: 4 rows; `CANCELLED`: 3 rows), and the CRM timestamp fixture contains both `YYYY-MM-DD` and `DD-MM-YYYY` formats. Both are asserted by the fixture test.

@@ -1,5 +1,7 @@
 from datetime import timezone
 from decimal import Decimal
+import csv, json
+from pathlib import Path
 from src.cleaning import campaign_name, latest, money, parse_timestamp, phone
 
 def test_phone_formats():
@@ -24,3 +26,15 @@ def test_latest_order_wins():
 def test_click_rule_is_explicit():
     impressions, clicks = 10, 11
     assert clicks > impressions
+
+def test_fixtures_cover_mixed_crm_dates_and_cancellation_spellings():
+    root=Path(__file__).resolve().parents[1]
+    timestamps=set()
+    for path in (root/"sources"/"crm").glob("*.csv"):
+        with path.open(encoding="utf-8-sig",newline="") as stream:
+            timestamps.update(row["created_at"] for row in csv.DictReader(stream))
+    assert any(value[2:3] == "-" for value in timestamps)
+    assert any(value[4:5] == "-" for value in timestamps)
+    orders=json.loads((root/"sources"/"store"/"orders.json").read_text(encoding="utf-8"))
+    statuses={row["status"] for row in orders}
+    assert {"CANCELED","CANCELLED"} <= statuses
